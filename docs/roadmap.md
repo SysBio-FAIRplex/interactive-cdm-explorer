@@ -36,7 +36,7 @@ Four entries still differ from Athena and require human judgment:
 | `4303445` | Domain | "Procedure" | "Observation" |
 | `44498217` | Not in Athena dump | "Blood", ICDO3 | (no entry; ICDO vocabularies weren't in the downloaded dump) |
 
-### Bullshit-concept references in case data
+### incorrect-concept references in case data
 Three case data files still reference concept_ids that, while technically valid
 OMOP concepts, are semantically wrong for the columns they sit in. Filed as
 content corrections owned by the data author:
