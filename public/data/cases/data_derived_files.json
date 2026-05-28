@@ -1,0 +1,63 @@
+{
+  "_README": "One snRNAseq assay run (A001) produces a primary FASTQ. Downstream processing derives BAM, then count matrix, then filtered matrix, then clustered analysis output. Each non-primary file points at its immediate parent via derived_from_file_asset_id. All files share assay_id = A001 because they descend from that run; lineage is independent of which assay run they came from.",
+
+  "rows": [
+    { "table": "ASSAY", "values": {
+      "assay_id": "A001",
+      "assay_type": "snRNAseq",
+      "platform": "10x Chromium v3",
+      "suspension_type": "single-nucleus",
+      "analyte_type": "RNA"
+    }},
+    { "table": "FILE_ASSET", "values": {
+      "file_asset_id": "F010",
+      "assay_id": "A001",
+      "derived_from_file_asset_id": "",
+      "file_name": "run1_raw.fastq.gz",
+      "file_format": "fastq.gz",
+      "file_role": "primary_sequence",
+      "uri": "s3://amp-omics/A001/run1_raw.fastq.gz",
+      "access_level": "controlled"
+    }},
+    { "table": "FILE_ASSET", "values": {
+      "file_asset_id": "F011",
+      "assay_id": "A001",
+      "derived_from_file_asset_id": "F010",
+      "file_name": "run1.bam",
+      "file_format": "bam",
+      "file_role": "aligned_reads",
+      "uri": "s3://amp-omics/A001/run1.bam",
+      "access_level": "controlled"
+    }},
+    { "table": "FILE_ASSET", "values": {
+      "file_asset_id": "F012",
+      "assay_id": "A001",
+      "derived_from_file_asset_id": "F011",
+      "file_name": "run1_raw_matrix.h5",
+      "file_format": "h5",
+      "file_role": "count_matrix_raw",
+      "uri": "s3://amp-omics/A001/run1_raw_matrix.h5",
+      "access_level": "controlled"
+    }},
+    { "table": "FILE_ASSET", "values": {
+      "file_asset_id": "F015",
+      "assay_id": "A001",
+      "derived_from_file_asset_id": "F012",
+      "file_name": "run1_filtered_matrix.h5",
+      "file_format": "h5",
+      "file_role": "count_matrix_filtered",
+      "uri": "s3://amp-omics/A001/run1_filtered_matrix.h5",
+      "access_level": "controlled"
+    }},
+    { "table": "FILE_ASSET", "values": {
+      "file_asset_id": "F016",
+      "assay_id": "A001",
+      "derived_from_file_asset_id": "F015",
+      "file_name": "run1_clustered.h5ad",
+      "file_format": "h5ad",
+      "file_role": "analysis_output",
+      "uri": "s3://amp-omics/A001/run1_clustered.h5ad",
+      "access_level": "open"
+    }}
+  ]
+}

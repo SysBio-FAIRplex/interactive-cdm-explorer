@@ -1,0 +1,1342 @@
+{
+  "1074624": {
+    "domain": "SPECIMEN",
+    "name": "Monocyte specimen",
+    "vocabulary": "SNOMED"
+  },
+  "1147049": {
+    "domain": "Metadata",
+    "name": "specimen.specimen_id",
+    "vocabulary": "CDM"
+  },
+  "1147082": {
+    "domain": "Metadata",
+    "name": "procedure_occurrence.procedure_occurrence_id",
+    "vocabulary": "CDM"
+  },
+  "1147127": {
+    "domain": "Metadata",
+    "name": "condition_occurrence.condition_occurrence_id",
+    "vocabulary": "CDM"
+  },
+  "1147138": {
+    "domain": "Metadata",
+    "name": "measurement.measurement_id",
+    "vocabulary": "CDM"
+  },
+  "1147140": {
+    "domain": "Metadata",
+    "name": "measurement.measurement_concept_id",
+    "vocabulary": "CDM"
+  },
+  "1147165": {
+    "domain": "Metadata",
+    "name": "observation.observation_id",
+    "vocabulary": "CDM"
+  },
+  "1147201": {
+    "domain": "Metadata",
+    "name": "provider.provider_id",
+    "vocabulary": "CDM"
+  },
+  "1176306": {
+    "domain": "Measurement",
+    "name": "Unique identifier [Identifier] of Initial sample",
+    "vocabulary": "LOINC"
+  },
+  "134057": {
+    "domain": "Condition",
+    "name": "Disorder of cardiovascular system",
+    "vocabulary": "SNOMED"
+  },
+  "1620476": {
+    "domain": "Meas Value",
+    "name": "ApoE phenotype E3/E4",
+    "vocabulary": "LOINC"
+  },
+  "1620613": {
+    "domain": "Meas Value",
+    "name": "ApoE phenotype E4/E4",
+    "vocabulary": "LOINC"
+  },
+  "1620858": {
+    "domain": "Meas Value",
+    "name": "ApoE phenotype E2/E4",
+    "vocabulary": "LOINC"
+  },
+  "1620859": {
+    "domain": "Meas Value",
+    "name": "ApoE phenotype E2/E2",
+    "vocabulary": "LOINC"
+  },
+  "1621052": {
+    "domain": "Meas Value",
+    "name": "ApoE phenotype E3/E3 (wild type)",
+    "vocabulary": "LOINC"
+  },
+  "1621144": {
+    "domain": "Meas Value",
+    "name": "ApoE phenotype E2/E3",
+    "vocabulary": "LOINC"
+  },
+  "1761789": {
+    "domain": "Observation",
+    "name": "Access to review healthcare data",
+    "vocabulary": "LOINC"
+  },
+  "1989817": {
+    "domain": "Meas Value",
+    "name": "Autopsy diagnosis",
+    "vocabulary": "LOINC"
+  },
+  "1989987": {
+    "domain": "Meas Value",
+    "name": "At rest",
+    "vocabulary": "LOINC"
+  },
+  "2000000101": {
+    "domain": "Metadata",
+    "name": "assay.assay_id",
+    "vocabulary": "CDM Extension (proposed)"
+  },
+  "2000000102": {
+    "domain": "Metadata",
+    "name": "file_asset.file_asset_id",
+    "vocabulary": "CDM Extension (proposed)"
+  },
+  "2213558": {
+    "domain": "Procedure",
+    "name": "Psychiatric evaluation of hospital records, other psychiatric reports, psychometric and/or projective tests, and other accumulated data for medical diagnostic purposes",
+    "vocabulary": "CPT4"
+  },
+  "3006309": {
+    "domain": "Measurement",
+    "name": "Institution data source Registry message",
+    "vocabulary": "LOINC"
+  },
+  "3011498": {
+    "domain": "Measurement",
+    "name": "APOE gene mutations found [Identifier] in Blood or Tissue by Molecular genetics method Nominal",
+    "vocabulary": "LOINC"
+  },
+  "3015746": {
+    "domain": "Measurement",
+    "name": "Specimen source identified",
+    "vocabulary": "LOINC"
+  },
+  "3026893": {
+    "domain": "Measurement",
+    "name": "Collection Duration of Specimen",
+    "vocabulary": "LOINC"
+  },
+  "3029139": {
+    "domain": "Measurement",
+    "name": "APOE gene alleles e2 and e3 and e4 [Identifier] in Blood or Tissue by Molecular genetics method Nominal",
+    "vocabulary": "LOINC"
+  },
+  "3031465": {
+    "domain": "Measurement",
+    "name": "APOE gene allele 1 [Identifier] in Blood or Tissue by Molecular genetics method",
+    "vocabulary": "LOINC"
+  },
+  "3031585": {
+    "domain": "Measurement",
+    "name": "Age of Blood Specimen",
+    "vocabulary": "LOINC"
+  },
+  "3032354": {
+    "domain": "Measurement",
+    "name": "APOE gene allele 2 [Identifier] in Blood or Tissue by Molecular genetics method",
+    "vocabulary": "LOINC"
+  },
+  "3034932": {
+    "domain": "Measurement",
+    "name": "Number of specimens received",
+    "vocabulary": "LOINC"
+  },
+  "3038421": {
+    "domain": "Observation",
+    "name": "Age at Death",
+    "vocabulary": "LOINC"
+  },
+  "3048520": {
+    "domain": "Measurement",
+    "name": "Genomic source class [Type]",
+    "vocabulary": "LOINC"
+  },
+  "3168054": {
+    "domain": "Measurement",
+    "name": "Consortium to Establish Registry for Alzheimer's Disease assessment tool",
+    "vocabulary": "Nebraska Lexicon"
+  },
+  "3186797": {
+    "domain": "Observation",
+    "name": "Presence of spongiosis on autopsy examination of neocortex of brain",
+    "vocabulary": "Nebraska Lexicon"
+  },
+  "3197418": {
+    "domain": "Observation",
+    "name": "Has Data Value",
+    "vocabulary": "Nebraska Lexicon"
+  },
+  "3197658": {
+    "domain": "Observation",
+    "name": "Specimen Preparation Technique",
+    "vocabulary": "Nebraska Lexicon"
+  },
+  "32036": {
+    "domain": "Visit",
+    "name": "Laboratory Visit",
+    "vocabulary": "Visit"
+  },
+  "32416": {
+    "domain": "Provider",
+    "name": "Laboratory Genetics and Genomics",
+    "vocabulary": "ABMS"
+  },
+  "32531": {
+    "domain": "Episode",
+    "name": "Treatment Regimen",
+    "vocabulary": "Episode"
+  },
+  "32533": {
+    "domain": "Episode",
+    "name": "Disease Episode",
+    "vocabulary": "Episode"
+  },
+  "32668": {
+    "domain": "Relationship",
+    "name": "Measurement to Specimen",
+    "vocabulary": "Relationship"
+  },
+  "32669": {
+    "domain": "Relationship",
+    "name": "Specimen to Measurement",
+    "vocabulary": "Relationship"
+  },
+  "32815": {
+    "domain": "Type Concept",
+    "name": "Death Certificate",
+    "vocabulary": "Type Concept"
+  },
+  "32865": {
+    "domain": "Type Concept",
+    "name": "Patient self-report",
+    "vocabulary": "Type Concept"
+  },
+  "32879": {
+    "domain": "Type Concept",
+    "name": "Registry",
+    "vocabulary": "Type Concept"
+  },
+  "32883": {
+    "domain": "Type Concept",
+    "name": "Survey",
+    "vocabulary": "Type Concept"
+  },
+  "32890": {
+    "domain": "Condition Status",
+    "name": "Admission diagnosis",
+    "vocabulary": "Condition Status"
+  },
+  "32891": {
+    "domain": "Condition Status",
+    "name": "Cause of death",
+    "vocabulary": "Condition Status"
+  },
+  "32892": {
+    "domain": "Condition Status",
+    "name": "Condition to be diagnosed by procedure",
+    "vocabulary": "Condition Status"
+  },
+  "32893": {
+    "domain": "Condition Status",
+    "name": "Confirmed diagnosis",
+    "vocabulary": "Condition Status"
+  },
+  "32894": {
+    "domain": "Condition Status",
+    "name": "Contributory cause of death",
+    "vocabulary": "Condition Status"
+  },
+  "32895": {
+    "domain": "Condition Status",
+    "name": "Death diagnosis",
+    "vocabulary": "Condition Status"
+  },
+  "32896": {
+    "domain": "Condition Status",
+    "name": "Discharge diagnosis",
+    "vocabulary": "Condition Status"
+  },
+  "32897": {
+    "domain": "Condition Status",
+    "name": "Immediate cause of death",
+    "vocabulary": "Condition Status"
+  },
+  "32898": {
+    "domain": "Condition Status",
+    "name": "Postoperative diagnosis",
+    "vocabulary": "Condition Status"
+  },
+  "32899": {
+    "domain": "Condition Status",
+    "name": "Preliminary diagnosis",
+    "vocabulary": "Condition Status"
+  },
+  "32900": {
+    "domain": "Condition Status",
+    "name": "Preoperative diagnosis",
+    "vocabulary": "Condition Status"
+  },
+  "32901": {
+    "domain": "Condition Status",
+    "name": "Primary admission diagnosis",
+    "vocabulary": "Condition Status"
+  },
+  "32902": {
+    "domain": "Condition Status",
+    "name": "Primary diagnosis",
+    "vocabulary": "Condition Status"
+  },
+  "32903": {
+    "domain": "Condition Status",
+    "name": "Primary discharge diagnosis",
+    "vocabulary": "Condition Status"
+  },
+  "32904": {
+    "domain": "Condition Status",
+    "name": "Primary referral diagnosis",
+    "vocabulary": "Condition Status"
+  },
+  "32905": {
+    "domain": "Condition Status",
+    "name": "Referral diagnosis",
+    "vocabulary": "Condition Status"
+  },
+  "32906": {
+    "domain": "Condition Status",
+    "name": "Resolved condition",
+    "vocabulary": "Condition Status"
+  },
+  "32907": {
+    "domain": "Condition Status",
+    "name": "Secondary admission diagnosis",
+    "vocabulary": "Condition Status"
+  },
+  "32908": {
+    "domain": "Condition Status",
+    "name": "Secondary diagnosis",
+    "vocabulary": "Condition Status"
+  },
+  "32909": {
+    "domain": "Condition Status",
+    "name": "Secondary discharge diagnosis",
+    "vocabulary": "Condition Status"
+  },
+  "32910": {
+    "domain": "Condition Status",
+    "name": "Secondary referral diagnosis",
+    "vocabulary": "Condition Status"
+  },
+  "32911": {
+    "domain": "Condition Status",
+    "name": "Underlying cause of death",
+    "vocabulary": "Condition Status"
+  },
+  "32948": {
+    "domain": "Episode",
+    "name": "Stable Disease",
+    "vocabulary": "Episode"
+  },
+  "32949": {
+    "domain": "Episode",
+    "name": "Progression",
+    "vocabulary": "Episode"
+  },
+  "35626265": {
+    "domain": "Observation",
+    "name": "First encounter by subject",
+    "vocabulary": "SNOMED"
+  },
+  "35814574": {
+    "domain": "Observation",
+    "name": "Data problem indicator",
+    "vocabulary": "UK Biobank"
+  },
+  "35814582": {
+    "domain": "Observation",
+    "name": "Data quality, calibrated on own data",
+    "vocabulary": "UK Biobank"
+  },
+  "35815526": {
+    "domain": "Observation",
+    "name": "Age at event",
+    "vocabulary": "UK Biobank"
+  },
+  "35822165": {
+    "domain": "Observation",
+    "name": "Parkinson's disease",
+    "vocabulary": "UK Biobank"
+  },
+  "35953767": {
+    "domain": "Measurement",
+    "name": "APOE (apolipoprotein E) gene variant measurement",
+    "vocabulary": "OMOP Genomic"
+  },
+  "36210180": {
+    "domain": "Meas Value",
+    "name": "Parkinson's disease",
+    "vocabulary": "LOINC"
+  },
+  "36303222": {
+    "domain": "Meas Value",
+    "name": "APOE e4/e4",
+    "vocabulary": "LOINC"
+  },
+  "36307526": {
+    "domain": "Meas Value",
+    "name": "APOE e2/e2",
+    "vocabulary": "LOINC"
+  },
+  "36307729": {
+    "domain": "Meas Value",
+    "name": "APOE e4",
+    "vocabulary": "LOINC"
+  },
+  "36308038": {
+    "domain": "Meas Value",
+    "name": "APOE e2",
+    "vocabulary": "LOINC"
+  },
+  "36308097": {
+    "domain": "Meas Value",
+    "name": "At home",
+    "vocabulary": "LOINC"
+  },
+  "36308156": {
+    "domain": "Meas Value",
+    "name": "APOE e2/e4",
+    "vocabulary": "LOINC"
+  },
+  "36310377": {
+    "domain": "Meas Value",
+    "name": "APOE e2/e3",
+    "vocabulary": "LOINC"
+  },
+  "36311054": {
+    "domain": "Meas Value",
+    "name": "APOE e3/e4",
+    "vocabulary": "LOINC"
+  },
+  "36311224": {
+    "domain": "Meas Value",
+    "name": "New disease diagnosis",
+    "vocabulary": "LOINC"
+  },
+  "36660247": {
+    "domain": "Measurement",
+    "name": "Specimen Processing comment",
+    "vocabulary": "LOINC"
+  },
+  "3667301": {
+    "domain": "Specimen",
+    "name": "Blood specimen in aerobic blood culture bottle",
+    "vocabulary": "SNOMED"
+  },
+  "3667306": {
+    "domain": "Specimen",
+    "name": "Blood specimen in anaerobic blood culture bottle",
+    "vocabulary": "SNOMED"
+  },
+  "36685552": {
+    "domain": "Observation",
+    "name": "Unified Parkinson's Disease Rating Scale total points",
+    "vocabulary": "SNOMED"
+  },
+  "36717874": {
+    "domain": "Specimen",
+    "name": "Pre-membrane lung blood specimen",
+    "vocabulary": "OMOP Extension"
+  },
+  "36717875": {
+    "domain": "Specimen",
+    "name": "Post-membrane lung blood specimen",
+    "vocabulary": "OMOP Extension"
+  },
+  "37116939": {
+    "domain": "Observation",
+    "name": "First specimen",
+    "vocabulary": "SNOMED"
+  },
+  "37155361": {
+    "domain": "Specimen",
+    "name": "Whole blood specimen with edetic acid",
+    "vocabulary": "SNOMED"
+  },
+  "37156628": {
+    "domain": "Spec Anatomic Site",
+    "name": "Structure of Brodmann area 11, prefrontal",
+    "vocabulary": "SNOMED"
+  },
+  "37303842": {
+    "domain": "Specimen",
+    "name": "Plasma specimen or serum specimen or whole blood specimen",
+    "vocabulary": "SNOMED"
+  },
+  "37399698": {
+    "domain": "Measurement",
+    "name": "Genotype",
+    "vocabulary": "SNOMED"
+  },
+  "37539837": {
+    "domain": "Observation",
+    "name": "Study Visit Window",
+    "vocabulary": "CDISC"
+  },
+  "37542726": {
+    "domain": "Observation",
+    "name": "Study Visit",
+    "vocabulary": "CDISC"
+  },
+  "38003564": {
+    "domain": "Ethnicity",
+    "name": "Not Hispanic or Latino",
+    "vocabulary": "Ethnicity"
+  },
+  "38004225": {
+    "domain": "Visit",
+    "name": "Ambulatory Genetics Clinic / Center",
+    "vocabulary": "NUCC"
+  },
+  "38004259": {
+    "domain": "Visit",
+    "name": "Ambulatory Research Clinic / Center",
+    "vocabulary": "NUCC"
+  },
+  "38004264": {
+    "domain": "Visit",
+    "name": "Ambulatory Sleep Disorder Diagnostic Clinic / Center",
+    "vocabulary": "NUCC"
+  },
+  "38004294": {
+    "domain": "Visit",
+    "name": "Clinical Medical Laboratory",
+    "vocabulary": "NUCC"
+  },
+  "38004296": {
+    "domain": "Visit",
+    "name": "Physiological Laboratory",
+    "vocabulary": "NUCC"
+  },
+  "38004305": {
+    "domain": "Visit",
+    "name": "Alzheimer Nursing Center (Dementia Center)",
+    "vocabulary": "NUCC"
+  },
+  "38004440": {
+    "domain": "Visit",
+    "name": "Respite Care",
+    "vocabulary": "NUCC"
+  },
+  "38004697": {
+    "domain": "Visit",
+    "name": "Slide Preparation Facility",
+    "vocabulary": "Medicare Specialty"
+  },
+  "4000611": {
+    "domain": "Specimen",
+    "name": "Dried blood specimen",
+    "vocabulary": "SNOMED"
+  },
+  "4001225": {
+    "domain": "Specimen",
+    "name": "Blood specimen",
+    "vocabulary": "SNOMED"
+  },
+  "4001226": {
+    "domain": "Specimen",
+    "name": "Mixed venous blood specimen",
+    "vocabulary": "SNOMED"
+  },
+  "4001346": {
+    "domain": "Specimen",
+    "name": "Specimen from blood product",
+    "vocabulary": "SNOMED"
+  },
+  "4001347": {
+    "domain": "Specimen",
+    "name": "Specimen from blood bag",
+    "vocabulary": "SNOMED"
+  },
+  "4002219": {
+    "domain": "Specimen",
+    "name": "Menstrual blood specimen",
+    "vocabulary": "SNOMED"
+  },
+  "4032248": {
+    "domain": "Procedure",
+    "name": "Autopsy pathology procedure AND/OR service",
+    "vocabulary": "SNOMED"
+  },
+  "4038568": {
+    "domain": "Observation",
+    "name": "Age at starting drinking",
+    "vocabulary": "SNOMED"
+  },
+  "4042135": {
+    "domain": "Condition",
+    "name": "Finding related to molecular sequence data",
+    "vocabulary": "SNOMED"
+  },
+  "4045667": {
+    "domain": "Specimen",
+    "name": "Venous blood specimen",
+    "vocabulary": "SNOMED"
+  },
+  "4045668": {
+    "domain": "Specimen",
+    "name": "Blood specimen from blood product",
+    "vocabulary": "SNOMED"
+  },
+  "4045670": {
+    "domain": "Specimen",
+    "name": "Specimen from blood bag from patient",
+    "vocabulary": "SNOMED"
+  },
+  "4045671": {
+    "domain": "Specimen",
+    "name": "Specimen from blood bag from blood product",
+    "vocabulary": "SNOMED"
+  },
+  "4046276": {
+    "domain": "Specimen",
+    "name": "Blood specimen from control",
+    "vocabulary": "SNOMED"
+  },
+  "4046277": {
+    "domain": "Specimen",
+    "name": "Blood specimen from patient",
+    "vocabulary": "SNOMED"
+  },
+  "4046282": {
+    "domain": "Specimen",
+    "name": "Erythrocyte specimen from blood donor",
+    "vocabulary": "SNOMED"
+  },
+  "4046367": {
+    "domain": "Specimen",
+    "name": "Serum specimen from blood product",
+    "vocabulary": "SNOMED"
+  },
+  "4046833": {
+    "domain": "Specimen",
+    "name": "Blood specimen obtained from umbilicus",
+    "vocabulary": "SNOMED"
+  },
+  "4046834": {
+    "domain": "Specimen",
+    "name": "Capillary blood specimen",
+    "vocabulary": "SNOMED"
+  },
+  "4046835": {
+    "domain": "Specimen",
+    "name": "Cord blood specimen",
+    "vocabulary": "SNOMED"
+  },
+  "4046836": {
+    "domain": "Specimen",
+    "name": "Cord blood specimen from fetus",
+    "vocabulary": "SNOMED"
+  },
+  "4047495": {
+    "domain": "Specimen",
+    "name": "Peripheral blood specimen",
+    "vocabulary": "SNOMED"
+  },
+  "4047496": {
+    "domain": "Specimen",
+    "name": "Arterial blood specimen",
+    "vocabulary": "SNOMED"
+  },
+  "4047497": {
+    "domain": "Specimen",
+    "name": "Blood specimen from blood donor",
+    "vocabulary": "SNOMED"
+  },
+  "40479555": {
+    "domain": "Specimen",
+    "name": "Blood specimen with anticoagulant",
+    "vocabulary": "SNOMED"
+  },
+  "40482922": {
+    "domain": "Specimen",
+    "name": "Blood specimen with EDTA",
+    "vocabulary": "SNOMED"
+  },
+  "40483839": {
+    "domain": "Observation",
+    "name": "Age at onset of clinical finding",
+    "vocabulary": "SNOMED"
+  },
+  "40486473": {
+    "domain": "Specimen",
+    "name": "Blood specimen obtained for blood culture",
+    "vocabulary": "SNOMED"
+  },
+  "40486989": {
+    "domain": "Specimen",
+    "name": "Blood specimen submitted in heparinized collection tube",
+    "vocabulary": "SNOMED"
+  },
+  "4048847": {
+    "domain": "Specimen",
+    "name": "Blood specimen from newborn",
+    "vocabulary": "SNOMED"
+  },
+  "4048851": {
+    "domain": "Specimen",
+    "name": "Erythrocyte specimen from blood product",
+    "vocabulary": "SNOMED"
+  },
+  "4048853": {
+    "domain": "Specimen",
+    "name": "Serum specimen from blood donor",
+    "vocabulary": "SNOMED"
+  },
+  "4050943": {
+    "domain": "Observation",
+    "name": "Family history with explicit context pertaining to aunt",
+    "vocabulary": "SNOMED"
+  },
+  "4051255": {
+    "domain": "Observation",
+    "name": "Family history with explicit context pertaining to mother",
+    "vocabulary": "SNOMED"
+  },
+  "4051256": {
+    "domain": "Observation",
+    "name": "Family history with explicit context pertaining to father",
+    "vocabulary": "SNOMED"
+  },
+  "4051258": {
+    "domain": "Observation",
+    "name": "Family history with explicit context pertaining to sister",
+    "vocabulary": "SNOMED"
+  },
+  "4051262": {
+    "domain": "Observation",
+    "name": "FH: Brother",
+    "vocabulary": "SNOMED"
+  },
+  "4051265": {
+    "domain": "Observation",
+    "name": "Family history with explicit context pertaining to uncle",
+    "vocabulary": "SNOMED"
+  },
+  "4052795": {
+    "domain": "Observation",
+    "name": "Family history with explicit context pertaining to son",
+    "vocabulary": "SNOMED"
+  },
+  "4052800": {
+    "domain": "Observation",
+    "name": "Family history with explicit context pertaining to maternal grandfather",
+    "vocabulary": "SNOMED"
+  },
+  "4052801": {
+    "domain": "Observation",
+    "name": "Family history with explicit context pertaining to paternal grandfather",
+    "vocabulary": "SNOMED"
+  },
+  "4053607": {
+    "domain": "Relationship",
+    "name": "First degree blood relative",
+    "vocabulary": "SNOMED"
+  },
+  "4054433": {
+    "domain": "Observation",
+    "name": "Family history with explicit context pertaining to daughter",
+    "vocabulary": "SNOMED"
+  },
+  "4070456": {
+    "domain": "Procedure",
+    "name": "Specimen Collection",
+    "vocabulary": "SNOMED"
+  },
+  "40758337": {
+    "domain": "Measurement",
+    "name": "DNA analysis discrete sequence variation panel",
+    "vocabulary": "LOINC"
+  },
+  "40758362": {
+    "domain": "Measurement",
+    "name": "Genetic analysis master panel",
+    "vocabulary": "LOINC"
+  },
+  "40761009": {
+    "domain": "Measurement",
+    "name": "Age of Specimen",
+    "vocabulary": "LOINC"
+  },
+  "40766652": {
+    "domain": "Observation",
+    "name": "Age at diagnosis",
+    "vocabulary": "LOINC"
+  },
+  "40768722": {
+    "domain": "Observation",
+    "name": "Speech [UPDRS]",
+    "vocabulary": "LOINC"
+  },
+  "4078510": {
+    "domain": "Procedure",
+    "name": "Interpretation of results of psychiatric examinations and data",
+    "vocabulary": "SNOMED"
+  },
+  "4104285": {
+    "domain": "Observation",
+    "name": "Brain tissue",
+    "vocabulary": "SNOMED"
+  },
+  "4105828": {
+    "domain": "Specimen",
+    "name": "Red blood cell fluid specimen",
+    "vocabulary": "SNOMED"
+  },
+  "4117419": {
+    "domain": "Specimen",
+    "name": "Blood film specimen",
+    "vocabulary": "SNOMED"
+  },
+  "4121980": {
+    "domain": "Meas Value",
+    "name": "Postmortem period",
+    "vocabulary": "SNOMED"
+  },
+  "4122283": {
+    "domain": "Specimen",
+    "name": "Whole blood specimen",
+    "vocabulary": "SNOMED"
+  },
+  "4122287": {
+    "domain": "Specimen",
+    "name": "White blood cell specimen",
+    "vocabulary": "SNOMED"
+  },
+  "4124267": {
+    "domain": "Specimen",
+    "name": "Postmortem tissue specimen",
+    "vocabulary": "SNOMED"
+  },
+  "4124288": {
+    "domain": "Specimen",
+    "name": "Clotted blood specimen",
+    "vocabulary": "SNOMED"
+  },
+  "4124289": {
+    "domain": "Specimen",
+    "name": "Blood clot specimen",
+    "vocabulary": "SNOMED"
+  },
+  "4132629": {
+    "domain": "Procedure",
+    "name": "Family history taking",
+    "vocabulary": "SNOMED"
+  },
+  "4133058": {
+    "domain": "Spec Anatomic Site",
+    "name": "Deep parotid lymph node",
+    "vocabulary": "SNOMED"
+  },
+  "4133684": {
+    "domain": "Measurement",
+    "name": "Apolipoprotein E genotype determination",
+    "vocabulary": "SNOMED"
+  },
+  "4136441": {
+    "domain": "Observation",
+    "name": "Apolipoprotein E genotype determination",
+    "vocabulary": "SNOMED"
+  },
+  "4145259": {
+    "domain": "Observation",
+    "name": "Patient registration data status",
+    "vocabulary": "SNOMED"
+  },
+  "4148886": {
+    "domain": "Observation",
+    "name": "Confidential patient data held",
+    "vocabulary": "SNOMED"
+  },
+  "4156190": {
+    "domain": "Meas Value",
+    "name": "Age values",
+    "vocabulary": "SNOMED"
+  },
+  "4156367": {
+    "domain": "Observation",
+    "name": "Genotype Types",
+    "vocabulary": "SNOMED"
+  },
+  "4160510": {
+    "domain": "Meas Value",
+    "name": "Postmortem result",
+    "vocabulary": "SNOMED"
+  },
+  "4162299": {
+    "domain": "Procedure",
+    "name": "Autopsy examination",
+    "vocabulary": "SNOMED"
+  },
+  "4167217": {
+    "domain": "Observation",
+    "name": "Family history of clinical finding",
+    "vocabulary": "SNOMED"
+  },
+  "4169175": {
+    "domain": "Measurement",
+    "name": "Mini-mental state examination",
+    "vocabulary": "SNOMED"
+  },
+  "4172703": {
+    "domain": "Meas Value Operator",
+    "name": "=",
+    "vocabulary": "SNOMED"
+  },
+  "4181037": {
+    "domain": "Measurement",
+    "name": "Genotype determination",
+    "vocabulary": "SNOMED"
+  },
+  "4182334": {
+    "domain": "Observation",
+    "name": "Family history of Parkinson's disease",
+    "vocabulary": "SNOMED"
+  },
+  "4203251": {
+    "domain": "Observation",
+    "name": "Patient data status",
+    "vocabulary": "SNOMED"
+  },
+  "4210301": {
+    "domain": "Observation",
+    "name": "Autopsy Diagnosis",
+    "vocabulary": "SNOMED"
+  },
+  "4210989": {
+    "domain": "Observation",
+    "name": "Family history with explicit context",
+    "vocabulary": "SNOMED"
+  },
+  "4212327": {
+    "domain": "Condition",
+    "name": "Molecular sequence data",
+    "vocabulary": "SNOMED"
+  },
+  "4220533": {
+    "domain": "Procedure",
+    "name": "Autopsy, gross examination with brain",
+    "vocabulary": "SNOMED"
+  },
+  "4227359": {
+    "domain": "Observation",
+    "name": "When",
+    "vocabulary": "SNOMED"
+  },
+  "4231949": {
+    "domain": "Condition",
+    "name": "Cerebral degeneration due to Parkinson's disease",
+    "vocabulary": "SNOMED"
+  },
+  "4235152": {
+    "domain": "Procedure",
+    "name": "Special autopsy procedure, explain by report",
+    "vocabulary": "SNOMED"
+  },
+  "42537789": {
+    "domain": "Specimen",
+    "name": "Fetal blood specimen",
+    "vocabulary": "SNOMED"
+  },
+  "42537871": {
+    "domain": "Specimen",
+    "name": "Blood smear specimen",
+    "vocabulary": "SNOMED"
+  },
+  "4260367": {
+    "domain": "Specimen",
+    "name": "Dried blood spot specimen",
+    "vocabulary": "SNOMED"
+  },
+  "42628334": {
+    "domain": "Observation",
+    "name": "Post mortem",
+    "vocabulary": "CPT4"
+  },
+  "4266507": {
+    "domain": "Procedure",
+    "name": "DNA analysis",
+    "vocabulary": "SNOMED"
+  },
+  "4269026": {
+    "domain": "Procedure",
+    "name": "Sample analysis",
+    "vocabulary": "SNOMED"
+  },
+  "42739580": {
+    "domain": "Observation",
+    "name": "Multiple Procedures",
+    "vocabulary": "CPT4"
+  },
+  "42739591": {
+    "domain": "Procedure",
+    "name": "Repeat Procedure or Service by Same Physician or Other Qualified Health Care Professional",
+    "vocabulary": "CPT4"
+  },
+  "42739976": {
+    "domain": "Measurement",
+    "name": "Repeat clinical diagnostic laboratory test",
+    "vocabulary": "CPT4"
+  },
+  "4303425": {
+    "domain": "Procedure",
+    "name": "Laboratory data interpretation",
+    "vocabulary": "SNOMED"
+  },
+  "4303445": {
+    "domain": "Procedure",
+    "name": "Research Data Collection",
+    "vocabulary": "SNOMED"
+  },
+  "4307859": {
+    "domain": "Observation",
+    "name": "Age at diagnosis",
+    "vocabulary": "SNOMED"
+  },
+  "4314734": {
+    "domain": "Condition",
+    "name": "Dementia associated with Parkinson's Disease",
+    "vocabulary": "SNOMED"
+  },
+  "4333894": {
+    "domain": "Observation",
+    "name": "Collection of forensic data",
+    "vocabulary": "SNOMED"
+  },
+  "43530525": {
+    "domain": "Observation",
+    "name": "About how old were you when you were first told you had dementia (includes Alzheimer's, vascular, etc.)?",
+    "vocabulary": "PPI"
+  },
+  "44498217": {
+    "domain": "Spec Anatomic Site",
+    "name": "Blood",
+    "vocabulary": "ICDO3"
+  },
+  "44782422": {
+    "domain": "Condition",
+    "name": "Dementia due to Parkinson's disease",
+    "vocabulary": "SNOMED"
+  },
+  "44786599": {
+    "domain": "Observation",
+    "name": "Post mortem",
+    "vocabulary": "HCPCS"
+  },
+  "44792078": {
+    "domain": "Observation",
+    "name": "Patient registration data verified",
+    "vocabulary": "SNOMED"
+  },
+  "44803831": {
+    "domain": "Observation",
+    "name": "Data",
+    "vocabulary": "SNOMED"
+  },
+  "44804112": {
+    "domain": "Observation",
+    "name": "Questionnaire",
+    "vocabulary": "SNOMED"
+  },
+  "44804279": {
+    "domain": "Observation",
+    "name": "Data analysis",
+    "vocabulary": "SNOMED"
+  },
+  "44808076": {
+    "domain": "Specimen",
+    "name": "Whole blood specimen with heparin",
+    "vocabulary": "SNOMED"
+  },
+  "44808077": {
+    "domain": "Specimen",
+    "name": "Whole blood specimen with fluoride oxalate",
+    "vocabulary": "SNOMED"
+  },
+  "44808078": {
+    "domain": "Specimen",
+    "name": "Whole blood specimen with perchlorate",
+    "vocabulary": "SNOMED"
+  },
+  "44808819": {
+    "domain": "Specimen",
+    "name": "Sterile defibrinated blood specimen",
+    "vocabulary": "SNOMED"
+  },
+  "44809105": {
+    "domain": "Observation",
+    "name": "Referral to Parkinson's service",
+    "vocabulary": "SNOMED"
+  },
+  "44810921": {
+    "domain": "Observation",
+    "name": "Research study follow-up",
+    "vocabulary": "SNOMED"
+  },
+  "44816633": {
+    "domain": "Observation",
+    "name": "Health data repository [Identifier]",
+    "vocabulary": "LOINC"
+  },
+  "45766301": {
+    "domain": "Specimen",
+    "name": "Arterial cord blood specimen",
+    "vocabulary": "SNOMED"
+  },
+  "45766302": {
+    "domain": "Specimen",
+    "name": "Venous cord blood specimen",
+    "vocabulary": "SNOMED"
+  },
+  "45770404": {
+    "domain": "Observation",
+    "name": "Pre-assessment questionnaire completed",
+    "vocabulary": "SNOMED"
+  },
+  "45770633": {
+    "domain": "Observation",
+    "name": "No family history of Parkinson's disease",
+    "vocabulary": "SNOMED"
+  },
+  "45770695": {
+    "domain": "Observation",
+    "name": "Everyday Cognition questionnaire completed",
+    "vocabulary": "SNOMED"
+  },
+  "45875957": {
+    "domain": "Observation",
+    "name": "Documents panels",
+    "vocabulary": "LOINC"
+  },
+  "45877868": {
+    "domain": "Meas Value",
+    "name": "At risk",
+    "vocabulary": "LOINC"
+  },
+  "45877986": {
+    "domain": "Meas Value",
+    "name": "Unknown",
+    "vocabulary": "LOINC"
+  },
+  "45878370": {
+    "domain": "Meas Value",
+    "name": "Dx at Autopsy",
+    "vocabulary": "LOINC"
+  },
+  "45882732": {
+    "domain": "Meas Value",
+    "name": "At work",
+    "vocabulary": "LOINC"
+  },
+  "45884169": {
+    "domain": "Meas Value",
+    "name": "Baseline",
+    "vocabulary": "LOINC"
+  },
+  "46233680": {
+    "domain": "Relationship",
+    "name": "Patient moved to",
+    "vocabulary": "Relationship"
+  },
+  "46233681": {
+    "domain": "Relationship",
+    "name": "Patient moved from",
+    "vocabulary": "Relationship"
+  },
+  "46233682": {
+    "domain": "Relationship",
+    "name": "Diastolic to systolic blood pressure measurement",
+    "vocabulary": "Relationship"
+  },
+  "46233683": {
+    "domain": "Relationship",
+    "name": "Systolic to diastolic blood pressure measurement",
+    "vocabulary": "Relationship"
+  },
+  "46233684": {
+    "domain": "Relationship",
+    "name": "Relevant condition of",
+    "vocabulary": "Relationship"
+  },
+  "46233685": {
+    "domain": "Relationship",
+    "name": "Condition relevant to",
+    "vocabulary": "Relationship"
+  },
+  "46233688": {
+    "domain": "Relationship",
+    "name": "Care Site is part of Care Site",
+    "vocabulary": "Relationship"
+  },
+  "46233689": {
+    "domain": "Relationship",
+    "name": "Care Site contains Care Site",
+    "vocabulary": "Relationship"
+  },
+  "46235144": {
+    "domain": "Observation",
+    "name": "Enrollment basis",
+    "vocabulary": "LOINC"
+  },
+  "46235847": {
+    "domain": "Observation",
+    "name": "Age at event onset",
+    "vocabulary": "LOINC"
+  },
+  "46236232": {
+    "domain": "Observation",
+    "name": "Data collected",
+    "vocabulary": "LOINC"
+  },
+  "46236967": {
+    "domain": "Observation",
+    "name": "Age at time of case investigation",
+    "vocabulary": "LOINC"
+  },
+  "581410": {
+    "domain": "Relationship",
+    "name": "Observation to Measurement",
+    "vocabulary": "Relationship"
+  },
+  "581411": {
+    "domain": "Relationship",
+    "name": "Measurement to Observation",
+    "vocabulary": "Relationship"
+  },
+  "581436": {
+    "domain": "Relationship",
+    "name": "Parent to Child Measurement",
+    "vocabulary": "Relationship"
+  },
+  "581437": {
+    "domain": "Relationship",
+    "name": "Child to Parent Measurement",
+    "vocabulary": "Relationship"
+  },
+  "602279": {
+    "domain": "Observation",
+    "name": "Specimen Collection Procedure",
+    "vocabulary": "SNOMED"
+  },
+  "618898": {
+    "domain": "Specimen",
+    "name": "Blood specimen in blood culture bottle",
+    "vocabulary": "SNOMED"
+  },
+  "706391": {
+    "domain": "Meas Value",
+    "name": "Note",
+    "vocabulary": "LOINC"
+  },
+  "713134": {
+    "domain": "Observation",
+    "name": "Family history with explicit context pertaining to grandparent",
+    "vocabulary": "OMOP Extension"
+  },
+  "713135": {
+    "domain": "Observation",
+    "name": "Family history with explicit context pertaining to cousin",
+    "vocabulary": "OMOP Extension"
+  },
+  "713136": {
+    "domain": "Observation",
+    "name": "Family history with explicit context pertaining to sibling",
+    "vocabulary": "OMOP Extension"
+  },
+  "713137": {
+    "domain": "Observation",
+    "name": "Family history with explicit context pertaining to child",
+    "vocabulary": "OMOP Extension"
+  },
+  "734306": {
+    "domain": "Measurement",
+    "name": "Initial Diagnosis",
+    "vocabulary": "Cancer Modifier"
+  },
+  "762635": {
+    "domain": "Specimen",
+    "name": "Bloody stool specimen",
+    "vocabulary": "SNOMED"
+  },
+  "762637": {
+    "domain": "Specimen",
+    "name": "Bloody fluid feces specimen",
+    "vocabulary": "SNOMED"
+  },
+  "764128": {
+    "domain": "Specimen",
+    "name": "Pre-partum vaginal blood specimen",
+    "vocabulary": "SNOMED"
+  },
+  "764569": {
+    "domain": "Specimen",
+    "name": "Donor pre-apheresis blood specimen",
+    "vocabulary": "SNOMED"
+  },
+  "8507": {
+    "domain": "Gender",
+    "name": "Male",
+    "vocabulary": "Gender"
+  },
+  "8527": {
+    "domain": "Race",
+    "name": "White",
+    "vocabulary": "Race"
+  },
+  "8532": {
+    "domain": "Gender",
+    "name": "Female",
+    "vocabulary": "Gender"
+  },
+  "8587": {
+    "domain": "Unit",
+    "name": "milliliter",
+    "vocabulary": "UCUM"
+  },
+  "8615": {
+    "domain": "Visit",
+    "name": "Assisted Living Facility",
+    "vocabulary": "CMS Place of Service"
+  },
+  "8809": {
+    "domain": "Visit",
+    "name": "Independent Laboratory",
+    "vocabulary": "CMS Place of Service"
+  },
+  "9202": {
+    "domain": "Visit",
+    "name": "Outpatient Visit",
+    "vocabulary": "Visit"
+  },
+  "9448": {
+    "domain": "Unit",
+    "name": "Year",
+    "vocabulary": "UCUM"
+  },
+  "9665": {
+    "domain": "UNIT",
+    "name": "microliter",
+    "vocabulary": "UCUM"
+  }
+}

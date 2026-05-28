@@ -1,0 +1,31 @@
+{
+  "_README": "SYSBIO-P001 has a clinical lab report PDF in the record. No assay produced it. The OBSERVATION row ties the file to the person via polymorphic FK (observation_event_id = F001, obs_event_field_concept_id = 2000000102).",
+
+  "rows": [
+    { "table": "PERSON", "values": {
+      "person_id": "SYSBIO-P001",
+      "gender_concept_id": "8507",
+      "year_of_birth": "1953",
+      "race_concept_id": "8527",
+      "ethnicity_concept_id": "38003564"
+    }},
+    { "table": "OBSERVATION", "values": {
+      "observation_id": "OBS-001",
+      "person_id": "SYSBIO-P001",
+      "observation_concept_id": "44816633",
+      "observation_date": "2024-03-15",
+      "obs_event_field_concept_id": "2000000102",
+      "observation_event_id": "F001"
+    }},
+    { "table": "FILE_ASSET", "values": {
+      "file_asset_id": "F001",
+      "assay_id": "",
+      "derived_from_file_asset_id": "",
+      "file_name": "lab_report_2024-03-15.pdf",
+      "file_format": "pdf",
+      "file_role": "clinical_document",
+      "uri": "s3://amp-clinical/SYSBIO-P001/lab_report_2024-03-15.pdf",
+      "access_level": "controlled"
+    }}
+  ]
+}

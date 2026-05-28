@@ -1,0 +1,83 @@
+{
+  "_README": "One whole-blood specimen (SPEC020) from SYSBIO-P001 is used in two separate assay runs: snRNAseq (A003) and snATACseq (A004). Each assay run gets its own MEASUREMENT row, its own FACT_RELATIONSHIP row pointing back to the same SPECIMEN, and its own OBSERVATION pointing at its own ASSAY. The mirror of Case 6: now the specimen is the shared anchor, and the multiplexing is across assays rather than across specimens.",
+
+  "rows": [
+    { "table": "PERSON", "values": {
+      "person_id": "SYSBIO-P001",
+      "gender_concept_id": "8507",
+      "year_of_birth": "1953",
+      "race_concept_id": "8527",
+      "ethnicity_concept_id": "38003564"
+    }},
+    { "table": "SPECIMEN", "values": {
+      "specimen_id": "SPEC020",
+      "person_id": "SYSBIO-P001",
+      "specimen_concept_id": "4132672",
+      "specimen_date": "2022-09-08"
+    }},
+    { "table": "MEASUREMENT", "values": {
+      "measurement_id": "MEAS020",
+      "person_id": "SYSBIO-P001",
+      "measurement_concept_id": "3015746",
+      "measurement_date": "2022-09-08",
+      "visit_occurrence_id": "V020",
+      "meas_event_field_concept_id": "1147049",
+      "measurement_event_id": "SPEC020"
+    }},
+    { "table": "MEASUREMENT", "values": {
+      "measurement_id": "MEAS021",
+      "person_id": "SYSBIO-P001",
+      "measurement_concept_id": "3015746",
+      "measurement_date": "2022-09-08",
+      "visit_occurrence_id": "V020",
+      "meas_event_field_concept_id": "1147049",
+      "measurement_event_id": "SPEC020"
+    }},
+    { "table": "FACT_RELATIONSHIP", "values": {
+      "domain_concept_id_1": "36",
+      "fact_id_1": "SPEC020",
+      "domain_concept_id_2": "21",
+      "fact_id_2": "MEAS020",
+      "relationship_concept_id": "32669"
+    }},
+    { "table": "FACT_RELATIONSHIP", "values": {
+      "domain_concept_id_1": "36",
+      "fact_id_1": "SPEC020",
+      "domain_concept_id_2": "21",
+      "fact_id_2": "MEAS021",
+      "relationship_concept_id": "32669"
+    }},
+    { "table": "OBSERVATION", "values": {
+      "observation_id": "OBS020",
+      "person_id": "SYSBIO-P001",
+      "observation_concept_id": "4303445",
+      "observation_date": "2022-09-15",
+      "visit_occurrence_id": "V020",
+      "obs_event_field_concept_id": "2000000101",
+      "observation_event_id": "A003"
+    }},
+    { "table": "OBSERVATION", "values": {
+      "observation_id": "OBS021",
+      "person_id": "SYSBIO-P001",
+      "observation_concept_id": "4303445",
+      "observation_date": "2022-09-15",
+      "visit_occurrence_id": "V020",
+      "obs_event_field_concept_id": "2000000101",
+      "observation_event_id": "A004"
+    }},
+    { "table": "ASSAY", "values": {
+      "assay_id": "A003",
+      "assay_type": "snRNAseq",
+      "platform": "10x Chromium v3",
+      "suspension_type": "single-nucleus",
+      "analyte_type": "RNA"
+    }},
+    { "table": "ASSAY", "values": {
+      "assay_id": "A004",
+      "assay_type": "snATACseq",
+      "platform": "10x Chromium Multiome",
+      "suspension_type": "single-nucleus",
+      "analyte_type": "DNA"
+    }}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "tableName": "PROVIDER",
+  "primaryKey": "provider_id",
+  "columns": [
+    { "name": "provider_id", "type": "integer", "isPK": true },
+    { "name": "provider_name", "type": "varchar" },
+    { "name": "npi", "type": "varchar" },
+    { "name": "dea", "type": "varchar" },
+    { "name": "specialty_concept_id", "type": "integer" },
+    { "name": "care_site_id", "type": "integer", "fk": { "table": "CARE_SITE", "column": "care_site_id" } },
+    { "name": "year_of_birth", "type": "integer" },
+    { "name": "gender_concept_id", "type": "integer" },
+    { "name": "provider_source_value", "type": "varchar" },
+    { "name": "specialty_source_value", "type": "varchar" },
+    { "name": "specialty_source_concept_id", "type": "integer" },
+    { "name": "gender_source_value", "type": "varchar" },
+    { "name": "gender_source_concept_id", "type": "integer" }
+  ]
+}

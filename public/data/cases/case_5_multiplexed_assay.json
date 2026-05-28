@@ -1,0 +1,536 @@
+{
+  "_README": "Case 5: Multiplexed assay \u2014 three participants (SYSBIO-P005, P006, P007) all enrolled in AMP-PD Baseline v1.0. Whole blood collected at three different visits (2020-10-12 / 14 / 18). All three specimens pooled into a single snRNAseq run A501 on 2020-10-25. Raw outputs are multiplexed FASTQs F501 (R1) and F502 (R2) containing reads from all three donors. After demultiplexing, three per-donor filtered matrices F503/F504/F505 are produced. Demonstrates: N specimens \u2192 1 ASSAY pattern; per-file OBSERVATION granularity allows multiplexed files (F501/F502) to have ONE OBSERVATION ROW PER CONTRIBUTING PERSON (3 each); demuxed files have only the relevant person's OBSERVATION; assay-on-specimen MEASUREMENT uses polymorphic FK to SPECIMEN (1147049) rather than PROCEDURE \u2014 semantically richer for multiplex since each MEAS row is directly anchored to the specimen it describes. ASSAY has no provider_id (intentional: multiplex makes single-dataset attribution impossible to enforce at the assay level; files inherit per-record provenance via their OBSERVATIONs).",
+  "rows": [
+    {
+      "table": "PERSON",
+      "values": {
+        "person_id": "SYSBIO-P005",
+        "gender_concept_id": "8507",
+        "year_of_birth": "1950",
+        "race_concept_id": "8527",
+        "ethnicity_concept_id": "38003564"
+      }
+    },
+    {
+      "table": "PERSON",
+      "values": {
+        "person_id": "SYSBIO-P006",
+        "gender_concept_id": "8532",
+        "year_of_birth": "1952",
+        "race_concept_id": "8527",
+        "ethnicity_concept_id": "38003564"
+      }
+    },
+    {
+      "table": "PERSON",
+      "values": {
+        "person_id": "SYSBIO-P007",
+        "gender_concept_id": "8507",
+        "year_of_birth": "1948",
+        "race_concept_id": "8527",
+        "ethnicity_concept_id": "38003564"
+      }
+    },
+    {
+      "table": "PROVIDER",
+      "values": {
+        "provider_id": "PROV-AMPPD-V1",
+        "provider_name": "AMP-PD Baseline Collection v1.0",
+        "specialty_concept_id": "32416",
+        "provider_source_value": "AMP-PD-BL-v1.0"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-MEM-P005",
+        "person_id": "SYSBIO-P005",
+        "observation_concept_id": "44816633",
+        "observation_date": "2020-10-12",
+        "value_as_string": "AMP-PD-BL-v1.0",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-ACCESS-P005",
+        "person_id": "SYSBIO-P005",
+        "observation_concept_id": "1761789",
+        "observation_date": "2020-10-12",
+        "value_as_string": "https://amp-pd.org/get-data",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-MEM-P006",
+        "person_id": "SYSBIO-P006",
+        "observation_concept_id": "44816633",
+        "observation_date": "2020-10-14",
+        "value_as_string": "AMP-PD-BL-v1.0",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-ACCESS-P006",
+        "person_id": "SYSBIO-P006",
+        "observation_concept_id": "1761789",
+        "observation_date": "2020-10-14",
+        "value_as_string": "https://amp-pd.org/get-data",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-MEM-P007",
+        "person_id": "SYSBIO-P007",
+        "observation_concept_id": "44816633",
+        "observation_date": "2020-10-18",
+        "value_as_string": "AMP-PD-BL-v1.0",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-ACCESS-P007",
+        "person_id": "SYSBIO-P007",
+        "observation_concept_id": "1761789",
+        "observation_date": "2020-10-18",
+        "value_as_string": "https://amp-pd.org/get-data",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "VISIT_OCCURRENCE",
+      "values": {
+        "visit_occurrence_id": "V-501",
+        "person_id": "SYSBIO-P005",
+        "visit_concept_id": "32036",
+        "visit_start_date": "2020-10-12",
+        "visit_end_date": "2020-10-12",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "VISIT_OCCURRENCE",
+      "values": {
+        "visit_occurrence_id": "V-502",
+        "person_id": "SYSBIO-P006",
+        "visit_concept_id": "32036",
+        "visit_start_date": "2020-10-14",
+        "visit_end_date": "2020-10-14",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "VISIT_OCCURRENCE",
+      "values": {
+        "visit_occurrence_id": "V-503",
+        "person_id": "SYSBIO-P007",
+        "visit_concept_id": "32036",
+        "visit_start_date": "2020-10-18",
+        "visit_end_date": "2020-10-18",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "VISIT_OCCURRENCE",
+      "values": {
+        "visit_occurrence_id": "V-510",
+        "person_id": "SYSBIO-P005",
+        "visit_concept_id": "32036",
+        "visit_start_date": "2020-10-25",
+        "visit_end_date": "2020-10-25",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "VISIT_OCCURRENCE",
+      "values": {
+        "visit_occurrence_id": "V-511",
+        "person_id": "SYSBIO-P006",
+        "visit_concept_id": "32036",
+        "visit_start_date": "2020-10-25",
+        "visit_end_date": "2020-10-25",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "VISIT_OCCURRENCE",
+      "values": {
+        "visit_occurrence_id": "V-512",
+        "person_id": "SYSBIO-P007",
+        "visit_concept_id": "32036",
+        "visit_start_date": "2020-10-25",
+        "visit_end_date": "2020-10-25",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "PROCEDURE_OCCURRENCE",
+      "values": {
+        "procedure_occurrence_id": "PROC-501",
+        "person_id": "SYSBIO-P005",
+        "procedure_concept_id": "4070456",
+        "procedure_date": "2020-10-12",
+        "visit_occurrence_id": "V-501",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "PROCEDURE_OCCURRENCE",
+      "values": {
+        "procedure_occurrence_id": "PROC-502",
+        "person_id": "SYSBIO-P006",
+        "procedure_concept_id": "4070456",
+        "procedure_date": "2020-10-14",
+        "visit_occurrence_id": "V-502",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "PROCEDURE_OCCURRENCE",
+      "values": {
+        "procedure_occurrence_id": "PROC-503",
+        "person_id": "SYSBIO-P007",
+        "procedure_concept_id": "4070456",
+        "procedure_date": "2020-10-18",
+        "visit_occurrence_id": "V-503",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "PROCEDURE_OCCURRENCE",
+      "values": {
+        "procedure_occurrence_id": "PROC-510",
+        "person_id": "SYSBIO-P005",
+        "procedure_concept_id": "4269026",
+        "procedure_date": "2020-10-25",
+        "visit_occurrence_id": "V-510",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "PROCEDURE_OCCURRENCE",
+      "values": {
+        "procedure_occurrence_id": "PROC-511",
+        "person_id": "SYSBIO-P006",
+        "procedure_concept_id": "4269026",
+        "procedure_date": "2020-10-25",
+        "visit_occurrence_id": "V-511",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "PROCEDURE_OCCURRENCE",
+      "values": {
+        "procedure_occurrence_id": "PROC-512",
+        "person_id": "SYSBIO-P007",
+        "procedure_concept_id": "4269026",
+        "procedure_date": "2020-10-25",
+        "visit_occurrence_id": "V-512",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "SPECIMEN",
+      "values": {
+        "specimen_id": "SPEC-501",
+        "person_id": "SYSBIO-P005",
+        "specimen_concept_id": "4122283",
+        "specimen_date": "2020-10-12",
+        "quantity": "10",
+        "unit_concept_id": "8587"
+      }
+    },
+    {
+      "table": "SPECIMEN",
+      "values": {
+        "specimen_id": "SPEC-502",
+        "person_id": "SYSBIO-P006",
+        "specimen_concept_id": "4122283",
+        "specimen_date": "2020-10-14",
+        "quantity": "10",
+        "unit_concept_id": "8587"
+      }
+    },
+    {
+      "table": "SPECIMEN",
+      "values": {
+        "specimen_id": "SPEC-503",
+        "person_id": "SYSBIO-P007",
+        "specimen_concept_id": "4122283",
+        "specimen_date": "2020-10-18",
+        "quantity": "10",
+        "unit_concept_id": "8587"
+      }
+    },
+    {
+      "table": "MEASUREMENT",
+      "values": {
+        "measurement_id": "MEAS-510",
+        "person_id": "SYSBIO-P005",
+        "measurement_concept_id": "3015746",
+        "measurement_date": "2020-10-25",
+        "visit_occurrence_id": "V-510",
+        "meas_event_field_concept_id": "1147049",
+        "measurement_event_id": "SPEC-501",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "MEASUREMENT",
+      "values": {
+        "measurement_id": "MEAS-511",
+        "person_id": "SYSBIO-P006",
+        "measurement_concept_id": "3015746",
+        "measurement_date": "2020-10-25",
+        "visit_occurrence_id": "V-511",
+        "meas_event_field_concept_id": "1147049",
+        "measurement_event_id": "SPEC-502",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "MEASUREMENT",
+      "values": {
+        "measurement_id": "MEAS-512",
+        "person_id": "SYSBIO-P007",
+        "measurement_concept_id": "3015746",
+        "measurement_date": "2020-10-25",
+        "visit_occurrence_id": "V-512",
+        "meas_event_field_concept_id": "1147049",
+        "measurement_event_id": "SPEC-503",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "FACT_RELATIONSHIP",
+      "values": {
+        "domain_concept_id_1": "36",
+        "fact_id_1": "SPEC-501",
+        "domain_concept_id_2": "21",
+        "fact_id_2": "MEAS-510",
+        "relationship_concept_id": "32669"
+      }
+    },
+    {
+      "table": "FACT_RELATIONSHIP",
+      "values": {
+        "domain_concept_id_1": "36",
+        "fact_id_1": "SPEC-502",
+        "domain_concept_id_2": "21",
+        "fact_id_2": "MEAS-511",
+        "relationship_concept_id": "32669"
+      }
+    },
+    {
+      "table": "FACT_RELATIONSHIP",
+      "values": {
+        "domain_concept_id_1": "36",
+        "fact_id_1": "SPEC-503",
+        "domain_concept_id_2": "21",
+        "fact_id_2": "MEAS-512",
+        "relationship_concept_id": "32669"
+      }
+    },
+    {
+      "table": "ASSAY",
+      "values": {
+        "assay_id": "A501",
+        "assay_type": "snRNAseq",
+        "platform": "10x Chromium v3 (multiplexed, hashtag)",
+        "suspension_type": "single-nucleus",
+        "analyte_type": "RNA"
+      }
+    },
+    {
+      "table": "FILE_ASSET",
+      "values": {
+        "file_asset_id": "F501",
+        "assay_id": "A501",
+        "derived_from_file_asset_id": "",
+        "file_name": "A501_pooled_R1.fastq.gz",
+        "file_format": "fastq.gz",
+        "file_role": "primary_sequence_multiplexed",
+        "uri": "s3://amp-pd-omics/A501/A501_pooled_R1.fastq.gz",
+        "access_level": "controlled"
+      }
+    },
+    {
+      "table": "FILE_ASSET",
+      "values": {
+        "file_asset_id": "F502",
+        "assay_id": "A501",
+        "derived_from_file_asset_id": "",
+        "file_name": "A501_pooled_R2.fastq.gz",
+        "file_format": "fastq.gz",
+        "file_role": "primary_sequence_multiplexed",
+        "uri": "s3://amp-pd-omics/A501/A501_pooled_R2.fastq.gz",
+        "access_level": "controlled"
+      }
+    },
+    {
+      "table": "FILE_ASSET",
+      "values": {
+        "file_asset_id": "F503",
+        "assay_id": "A501",
+        "derived_from_file_asset_id": "F501",
+        "file_name": "SYSBIO-P005_A501_demuxed_matrix.h5",
+        "file_format": "h5",
+        "file_role": "count_matrix_demuxed",
+        "uri": "s3://amp-pd-omics/A501/SYSBIO-P005_A501_demuxed_matrix.h5",
+        "access_level": "controlled"
+      }
+    },
+    {
+      "table": "FILE_ASSET",
+      "values": {
+        "file_asset_id": "F504",
+        "assay_id": "A501",
+        "derived_from_file_asset_id": "F501",
+        "file_name": "SYSBIO-P006_A501_demuxed_matrix.h5",
+        "file_format": "h5",
+        "file_role": "count_matrix_demuxed",
+        "uri": "s3://amp-pd-omics/A501/SYSBIO-P006_A501_demuxed_matrix.h5",
+        "access_level": "controlled"
+      }
+    },
+    {
+      "table": "FILE_ASSET",
+      "values": {
+        "file_asset_id": "F505",
+        "assay_id": "A501",
+        "derived_from_file_asset_id": "F501",
+        "file_name": "SYSBIO-P007_A501_demuxed_matrix.h5",
+        "file_format": "h5",
+        "file_role": "count_matrix_demuxed",
+        "uri": "s3://amp-pd-omics/A501/SYSBIO-P007_A501_demuxed_matrix.h5",
+        "access_level": "controlled"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-FILE-F501-P005",
+        "person_id": "SYSBIO-P005",
+        "observation_concept_id": "4303445",
+        "observation_date": "2020-10-30",
+        "visit_occurrence_id": "V-510",
+        "obs_event_field_concept_id": "2000000102",
+        "observation_event_id": "F501",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-FILE-F501-P006",
+        "person_id": "SYSBIO-P006",
+        "observation_concept_id": "4303445",
+        "observation_date": "2020-10-30",
+        "visit_occurrence_id": "V-511",
+        "obs_event_field_concept_id": "2000000102",
+        "observation_event_id": "F501",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-FILE-F501-P007",
+        "person_id": "SYSBIO-P007",
+        "observation_concept_id": "4303445",
+        "observation_date": "2020-10-30",
+        "visit_occurrence_id": "V-512",
+        "obs_event_field_concept_id": "2000000102",
+        "observation_event_id": "F501",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-FILE-F502-P005",
+        "person_id": "SYSBIO-P005",
+        "observation_concept_id": "4303445",
+        "observation_date": "2020-10-30",
+        "visit_occurrence_id": "V-510",
+        "obs_event_field_concept_id": "2000000102",
+        "observation_event_id": "F502",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-FILE-F502-P006",
+        "person_id": "SYSBIO-P006",
+        "observation_concept_id": "4303445",
+        "observation_date": "2020-10-30",
+        "visit_occurrence_id": "V-511",
+        "obs_event_field_concept_id": "2000000102",
+        "observation_event_id": "F502",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-FILE-F502-P007",
+        "person_id": "SYSBIO-P007",
+        "observation_concept_id": "4303445",
+        "observation_date": "2020-10-30",
+        "visit_occurrence_id": "V-512",
+        "obs_event_field_concept_id": "2000000102",
+        "observation_event_id": "F502",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-FILE-F503",
+        "person_id": "SYSBIO-P005",
+        "observation_concept_id": "4303445",
+        "observation_date": "2020-11-02",
+        "visit_occurrence_id": "V-510",
+        "obs_event_field_concept_id": "2000000102",
+        "observation_event_id": "F503",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-FILE-F504",
+        "person_id": "SYSBIO-P006",
+        "observation_concept_id": "4303445",
+        "observation_date": "2020-11-02",
+        "visit_occurrence_id": "V-511",
+        "obs_event_field_concept_id": "2000000102",
+        "observation_event_id": "F504",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-FILE-F505",
+        "person_id": "SYSBIO-P007",
+        "observation_concept_id": "4303445",
+        "observation_date": "2020-11-02",
+        "visit_occurrence_id": "V-512",
+        "obs_event_field_concept_id": "2000000102",
+        "observation_event_id": "F505",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    }
+  ]
+}

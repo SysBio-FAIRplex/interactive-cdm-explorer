@@ -1,0 +1,15 @@
+{
+  "setId": "case_full_bridge",
+  "displayName": "Case 5: Full bridge — specimen to assay to files",
+  "tables": [
+    { "tableName": "PERSON",               "position": { "x": 0,    "y": 0 },    "visible": true },
+    { "tableName": "VISIT_OCCURRENCE",     "position": { "x": 500,  "y": 0 },    "visible": true },
+    { "tableName": "PROCEDURE_OCCURRENCE", "position": { "x": 1000, "y": 0 },    "visible": true },
+    { "tableName": "SPECIMEN",             "position": { "x": 1500, "y": 0 },    "visible": true },
+    { "tableName": "MEASUREMENT",          "position": { "x": 1000, "y": 600 },  "visible": true },
+    { "tableName": "FACT_RELATIONSHIP",    "position": { "x": 1500, "y": 600 },  "visible": true },
+    { "tableName": "OBSERVATION",          "position": { "x": 500,  "y": 600 },  "visible": true },
+    { "tableName": "ASSAY",                "position": { "x": 0,    "y": 1200 }, "visible": true },
+    { "tableName": "FILE_ASSET",           "position": { "x": 500,  "y": 1200 }, "visible": true }
+  ]
+}

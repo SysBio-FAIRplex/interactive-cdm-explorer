@@ -1,0 +1,190 @@
+{
+  "_README": "Example 1 \u2014 Single participant (SYSBIO-P001) in a single dataset (AMP-PD baseline release v1.0). REVISED: one OBSERVATION row per FILE_ASSET to satisfy per-file provenance/governance. Each file is independently traceable to person/dataset/visit in 2 joins via its own OBSERVATION row (polymorphic FK: obs_event_field_concept_id = 2000000102, observation_event_id = file_asset_id). FILE_ASSET.assay_id remains for assay-to-file linkage. ASSAY-pointing OBSERVATION dropped \u2014 that information is implicit when files exist.",
+  "rows": [
+    {
+      "table": "PERSON",
+      "values": {
+        "person_id": "SYSBIO-P001",
+        "gender_concept_id": "8507",
+        "year_of_birth": "1953",
+        "race_concept_id": "8527",
+        "ethnicity_concept_id": "38003564"
+      }
+    },
+    {
+      "table": "PROVIDER",
+      "values": {
+        "provider_id": "PROV-AMPPD-V1",
+        "provider_name": "AMP-PD Baseline Collection v1.0",
+        "specialty_concept_id": "32416",
+        "provider_source_value": "AMP-PD-BL-v1.0"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-MEM-001",
+        "person_id": "SYSBIO-P001",
+        "observation_concept_id": "44816633",
+        "observation_date": "2020-06-15",
+        "value_as_string": "AMP-PD-BL-v1.0",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-ACCESS-001",
+        "person_id": "SYSBIO-P001",
+        "observation_concept_id": "1761789",
+        "observation_date": "2020-06-15",
+        "value_as_string": "https://amp-pd.org/get-data",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "VISIT_OCCURRENCE",
+      "values": {
+        "visit_occurrence_id": "V-001",
+        "person_id": "SYSBIO-P001",
+        "visit_concept_id": "32036",
+        "visit_start_date": "2020-06-15",
+        "visit_end_date": "2020-06-15",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "PROCEDURE_OCCURRENCE",
+      "values": {
+        "procedure_occurrence_id": "PROC-001",
+        "person_id": "SYSBIO-P001",
+        "procedure_concept_id": "4070456",
+        "procedure_date": "2020-06-15",
+        "visit_occurrence_id": "V-001",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "SPECIMEN",
+      "values": {
+        "specimen_id": "SPEC-001",
+        "person_id": "SYSBIO-P001",
+        "specimen_concept_id": "4122283",
+        "specimen_date": "2020-06-15",
+        "quantity": "10",
+        "unit_concept_id": "8587"
+      }
+    },
+    {
+      "table": "MEASUREMENT",
+      "values": {
+        "measurement_id": "MEAS-001",
+        "person_id": "SYSBIO-P001",
+        "measurement_concept_id": "3015746",
+        "measurement_date": "2020-06-15",
+        "visit_occurrence_id": "V-001",
+        "meas_event_field_concept_id": "1147138",
+        "measurement_event_id": "PROC-001",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "FACT_RELATIONSHIP",
+      "values": {
+        "domain_concept_id_1": "36",
+        "fact_id_1": "SPEC-001",
+        "domain_concept_id_2": "21",
+        "fact_id_2": "MEAS-001",
+        "relationship_concept_id": "32669"
+      }
+    },
+    {
+      "table": "ASSAY",
+      "values": {
+        "assay_id": "A001",
+        "assay_type": "snRNAseq",
+        "platform": "10x Chromium v3",
+        "suspension_type": "single-nucleus",
+        "analyte_type": "RNA"
+      }
+    },
+    {
+      "table": "FILE_ASSET",
+      "values": {
+        "file_asset_id": "F101",
+        "assay_id": "A001",
+        "derived_from_file_asset_id": "",
+        "file_name": "SYSBIO-P001_A001_R1.fastq.gz",
+        "file_format": "fastq.gz",
+        "file_role": "primary_sequence",
+        "uri": "s3://amp-pd-omics/A001/SYSBIO-P001_A001_R1.fastq.gz",
+        "access_level": "controlled"
+      }
+    },
+    {
+      "table": "FILE_ASSET",
+      "values": {
+        "file_asset_id": "F102",
+        "assay_id": "A001",
+        "derived_from_file_asset_id": "",
+        "file_name": "SYSBIO-P001_A001_R2.fastq.gz",
+        "file_format": "fastq.gz",
+        "file_role": "primary_sequence",
+        "uri": "s3://amp-pd-omics/A001/SYSBIO-P001_A001_R2.fastq.gz",
+        "access_level": "controlled"
+      }
+    },
+    {
+      "table": "FILE_ASSET",
+      "values": {
+        "file_asset_id": "F103",
+        "assay_id": "A001",
+        "derived_from_file_asset_id": "F101",
+        "file_name": "SYSBIO-P001_A001_filtered_matrix.h5",
+        "file_format": "h5",
+        "file_role": "count_matrix_filtered",
+        "uri": "s3://amp-pd-omics/A001/SYSBIO-P001_A001_filtered_matrix.h5",
+        "access_level": "controlled"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-FILE-F101",
+        "person_id": "SYSBIO-P001",
+        "observation_concept_id": "4303445",
+        "observation_date": "2020-06-20",
+        "visit_occurrence_id": "V-001",
+        "obs_event_field_concept_id": "2000000102",
+        "observation_event_id": "F101",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-FILE-F102",
+        "person_id": "SYSBIO-P001",
+        "observation_concept_id": "4303445",
+        "observation_date": "2020-06-20",
+        "visit_occurrence_id": "V-001",
+        "obs_event_field_concept_id": "2000000102",
+        "observation_event_id": "F102",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-FILE-F103",
+        "person_id": "SYSBIO-P001",
+        "observation_concept_id": "4303445",
+        "observation_date": "2020-06-22",
+        "visit_occurrence_id": "V-001",
+        "obs_event_field_concept_id": "2000000102",
+        "observation_event_id": "F103",
+        "provider_id": "PROV-AMPPD-V1"
+      }
+    }
+  ]
+}

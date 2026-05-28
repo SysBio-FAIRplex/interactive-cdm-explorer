@@ -1,0 +1,38 @@
+{
+  "tableName": "COHORT_DEFINITION",
+  "primaryKey": "cohort_definition_id",
+  "columns": [
+    {
+      "name": "cohort_definition_id",
+      "type": "integer",
+      "isPK": true
+    },
+    {
+      "name": "cohort_definition_name",
+      "type": "varchar"
+    },
+    {
+      "name": "cohort_definition_description",
+      "type": "text"
+    },
+    {
+      "name": "definition_type_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "cohort_definition_syntax",
+      "type": "text"
+    },
+    {
+      "name": "subject_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "cohort_initiation_date",
+      "type": "date"
+    }
+  ],
+  "patientAttribution": {
+    "via": "global"
+  }
+}

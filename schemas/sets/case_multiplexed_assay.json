@@ -1,0 +1,13 @@
+{
+  "setId": "case_multiplexed_assay",
+  "displayName": "Case 6: Multiplexed assay — N specimens, one run",
+  "tables": [
+    { "tableName": "PERSON",            "position": { "x": 0,    "y": 0 },   "visible": true },
+    { "tableName": "SPECIMEN",          "position": { "x": 500,  "y": 0 },   "visible": true },
+    { "tableName": "MEASUREMENT",       "position": { "x": 1000, "y": 0 },   "visible": true },
+    { "tableName": "FACT_RELATIONSHIP", "position": { "x": 1500, "y": 0 },   "visible": true },
+    { "tableName": "OBSERVATION",       "position": { "x": 500,  "y": 700 }, "visible": true },
+    { "tableName": "ASSAY",             "position": { "x": 1000, "y": 700 }, "visible": true },
+    { "tableName": "FILE_ASSET",        "position": { "x": 1500, "y": 700 }, "visible": true }
+  ]
+}

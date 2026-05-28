@@ -1,0 +1,279 @@
+{
+  "_README": "Case 3: Child specimens \u2014 SYSBIO-P003 enrolled in AMP-AD ROSMAP v3.0. Brain tissue parent specimen SPEC-301 collected via harvest procedure PROC-301 (2022-04-15). Parent aliquoted into child SPEC-302 (prefrontal cortex) via processing procedure PROC-302 (2022-05-10). Child specimen run through snRNAseq assay A301 via assay-run procedure PROC-303 (2022-06-01), producing files F301/F302/F303. Demonstrates: procedure-centric model with 3 PROCEDURE_OCCURRENCE rows (harvest / processing / assay-run); MEASUREMENT-based parent-child lineage using concept 1176306 'Unique identifier of Initial sample' with value_as_string holding parent identifier; assays attach to CHILD specimen, not parent; parent reachable only by walking the lineage MEASUREMENT. procedure_type_concept_id values omitted (TBD per Open Decisions); will distinguish harvest vs processing vs assay-run procedures once committed.",
+  "rows": [
+    {
+      "table": "PERSON",
+      "values": {
+        "person_id": "SYSBIO-P003",
+        "gender_concept_id": "8532",
+        "year_of_birth": "1948",
+        "race_concept_id": "8527",
+        "ethnicity_concept_id": "38003564"
+      }
+    },
+    {
+      "table": "PROVIDER",
+      "values": {
+        "provider_id": "PROV-AMPAD-ROSMAP",
+        "provider_name": "AMP-AD ROSMAP v3.0",
+        "specialty_concept_id": "32416",
+        "provider_source_value": "AMP-AD-ROSMAP-v3.0"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-MEM-P003",
+        "person_id": "SYSBIO-P003",
+        "observation_concept_id": "44816633",
+        "observation_date": "2022-04-15",
+        "value_as_string": "AMP-AD-ROSMAP-v3.0",
+        "provider_id": "PROV-AMPAD-ROSMAP"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-ACCESS-P003",
+        "person_id": "SYSBIO-P003",
+        "observation_concept_id": "1761789",
+        "observation_date": "2022-04-15",
+        "value_as_string": "https://www.radc.rush.edu/data-access",
+        "provider_id": "PROV-AMPAD-ROSMAP"
+      }
+    },
+    {
+      "table": "VISIT_OCCURRENCE",
+      "values": {
+        "visit_occurrence_id": "V-301",
+        "person_id": "SYSBIO-P003",
+        "visit_concept_id": "32036",
+        "visit_start_date": "2022-04-15",
+        "visit_end_date": "2022-04-15",
+        "provider_id": "PROV-AMPAD-ROSMAP"
+      }
+    },
+    {
+      "table": "VISIT_OCCURRENCE",
+      "values": {
+        "visit_occurrence_id": "V-302",
+        "person_id": "SYSBIO-P003",
+        "visit_concept_id": "32036",
+        "visit_start_date": "2022-05-10",
+        "visit_end_date": "2022-05-10",
+        "provider_id": "PROV-AMPAD-ROSMAP"
+      }
+    },
+    {
+      "table": "VISIT_OCCURRENCE",
+      "values": {
+        "visit_occurrence_id": "V-303",
+        "person_id": "SYSBIO-P003",
+        "visit_concept_id": "32036",
+        "visit_start_date": "2022-06-01",
+        "visit_end_date": "2022-06-01",
+        "provider_id": "PROV-AMPAD-ROSMAP"
+      }
+    },
+    {
+      "table": "PROCEDURE_OCCURRENCE",
+      "values": {
+        "procedure_occurrence_id": "PROC-301",
+        "person_id": "SYSBIO-P003",
+        "procedure_concept_id": "4070456",
+        "procedure_date": "2022-04-15",
+        "visit_occurrence_id": "V-301",
+        "provider_id": "PROV-AMPAD-ROSMAP"
+      }
+    },
+    {
+      "table": "PROCEDURE_OCCURRENCE",
+      "values": {
+        "procedure_occurrence_id": "PROC-302",
+        "person_id": "SYSBIO-P003",
+        "procedure_concept_id": "4070456",
+        "procedure_date": "2022-05-10",
+        "visit_occurrence_id": "V-302",
+        "provider_id": "PROV-AMPAD-ROSMAP"
+      }
+    },
+    {
+      "table": "PROCEDURE_OCCURRENCE",
+      "values": {
+        "procedure_occurrence_id": "PROC-303",
+        "person_id": "SYSBIO-P003",
+        "procedure_concept_id": "4269026",
+        "procedure_date": "2022-06-01",
+        "visit_occurrence_id": "V-303",
+        "provider_id": "PROV-AMPAD-ROSMAP"
+      }
+    },
+    {
+      "table": "SPECIMEN",
+      "values": {
+        "specimen_id": "SPEC-301",
+        "person_id": "SYSBIO-P003",
+        "specimen_concept_id": "4104285",
+        "specimen_date": "2022-04-15"
+      }
+    },
+    {
+      "table": "SPECIMEN",
+      "values": {
+        "specimen_id": "SPEC-302",
+        "person_id": "SYSBIO-P003",
+        "specimen_concept_id": "4104285",
+        "anatomic_site_concept_id": "37156628",
+        "specimen_date": "2022-05-10"
+      }
+    },
+    {
+      "table": "MEASUREMENT",
+      "values": {
+        "measurement_id": "MEAS-301",
+        "person_id": "SYSBIO-P003",
+        "measurement_concept_id": "3015746",
+        "measurement_date": "2022-04-15",
+        "visit_occurrence_id": "V-301",
+        "meas_event_field_concept_id": "1147138",
+        "measurement_event_id": "PROC-301",
+        "provider_id": "PROV-AMPAD-ROSMAP"
+      }
+    },
+    {
+      "table": "MEASUREMENT",
+      "values": {
+        "measurement_id": "MEAS-302",
+        "person_id": "SYSBIO-P003",
+        "measurement_concept_id": "1176306",
+        "measurement_date": "2022-05-10",
+        "visit_occurrence_id": "V-302",
+        "meas_event_field_concept_id": "1147049",
+        "measurement_event_id": "SPEC-302",
+        "value_as_string": "SPEC-301",
+        "provider_id": "PROV-AMPAD-ROSMAP"
+      }
+    },
+    {
+      "table": "MEASUREMENT",
+      "values": {
+        "measurement_id": "MEAS-303",
+        "person_id": "SYSBIO-P003",
+        "measurement_concept_id": "3015746",
+        "measurement_date": "2022-06-01",
+        "visit_occurrence_id": "V-303",
+        "meas_event_field_concept_id": "1147138",
+        "measurement_event_id": "PROC-303",
+        "provider_id": "PROV-AMPAD-ROSMAP"
+      }
+    },
+    {
+      "table": "FACT_RELATIONSHIP",
+      "values": {
+        "domain_concept_id_1": "36",
+        "fact_id_1": "SPEC-301",
+        "domain_concept_id_2": "21",
+        "fact_id_2": "MEAS-301",
+        "relationship_concept_id": "32669"
+      }
+    },
+    {
+      "table": "FACT_RELATIONSHIP",
+      "values": {
+        "domain_concept_id_1": "36",
+        "fact_id_1": "SPEC-302",
+        "domain_concept_id_2": "21",
+        "fact_id_2": "MEAS-303",
+        "relationship_concept_id": "32669"
+      }
+    },
+    {
+      "table": "ASSAY",
+      "values": {
+        "assay_id": "A301",
+        "assay_type": "snRNAseq",
+        "platform": "10x Chromium v3",
+        "suspension_type": "single-nucleus",
+        "analyte_type": "RNA"
+      }
+    },
+    {
+      "table": "FILE_ASSET",
+      "values": {
+        "file_asset_id": "F301",
+        "assay_id": "A301",
+        "derived_from_file_asset_id": "",
+        "file_name": "SYSBIO-P003_A301_R1.fastq.gz",
+        "file_format": "fastq.gz",
+        "file_role": "primary_sequence",
+        "uri": "s3://amp-ad-omics/A301/SYSBIO-P003_A301_R1.fastq.gz",
+        "access_level": "controlled"
+      }
+    },
+    {
+      "table": "FILE_ASSET",
+      "values": {
+        "file_asset_id": "F302",
+        "assay_id": "A301",
+        "derived_from_file_asset_id": "",
+        "file_name": "SYSBIO-P003_A301_R2.fastq.gz",
+        "file_format": "fastq.gz",
+        "file_role": "primary_sequence",
+        "uri": "s3://amp-ad-omics/A301/SYSBIO-P003_A301_R2.fastq.gz",
+        "access_level": "controlled"
+      }
+    },
+    {
+      "table": "FILE_ASSET",
+      "values": {
+        "file_asset_id": "F303",
+        "assay_id": "A301",
+        "derived_from_file_asset_id": "F301",
+        "file_name": "SYSBIO-P003_A301_filtered_matrix.h5",
+        "file_format": "h5",
+        "file_role": "count_matrix_filtered",
+        "uri": "s3://amp-ad-omics/A301/SYSBIO-P003_A301_filtered_matrix.h5",
+        "access_level": "controlled"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-FILE-F301",
+        "person_id": "SYSBIO-P003",
+        "observation_concept_id": "4303445",
+        "observation_date": "2022-06-08",
+        "visit_occurrence_id": "V-303",
+        "obs_event_field_concept_id": "2000000102",
+        "observation_event_id": "F301",
+        "provider_id": "PROV-AMPAD-ROSMAP"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-FILE-F302",
+        "person_id": "SYSBIO-P003",
+        "observation_concept_id": "4303445",
+        "observation_date": "2022-06-08",
+        "visit_occurrence_id": "V-303",
+        "obs_event_field_concept_id": "2000000102",
+        "observation_event_id": "F302",
+        "provider_id": "PROV-AMPAD-ROSMAP"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-FILE-F303",
+        "person_id": "SYSBIO-P003",
+        "observation_concept_id": "4303445",
+        "observation_date": "2022-06-12",
+        "visit_occurrence_id": "V-303",
+        "obs_event_field_concept_id": "2000000102",
+        "observation_event_id": "F303",
+        "provider_id": "PROV-AMPAD-ROSMAP"
+      }
+    }
+  ]
+}

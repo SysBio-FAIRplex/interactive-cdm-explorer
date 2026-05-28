@@ -1,0 +1,16 @@
+{
+  "setId": "case_4_clinical_file",
+  "displayName": "Case 4: Clinical file with no assay",
+  "tables": [
+    { "tableName": "PROVIDER",             "position": { "x": 0,    "y": 0 },    "visible": true },
+    { "tableName": "PERSON",               "position": { "x": 400,  "y": 0 },    "visible": true },
+    { "tableName": "OBSERVATION",          "position": { "x": 800,  "y": 0 },    "visible": true },
+    { "tableName": "VISIT_OCCURRENCE",     "position": { "x": 1300, "y": 0 },    "visible": true },
+    { "tableName": "PROCEDURE_OCCURRENCE", "position": { "x": 400,  "y": 600 },  "visible": false },
+    { "tableName": "SPECIMEN",             "position": { "x": 800,  "y": 600 },  "visible": false },
+    { "tableName": "MEASUREMENT",          "position": { "x": 1300, "y": 600 },  "visible": false },
+    { "tableName": "FACT_RELATIONSHIP",    "position": { "x": 1800, "y": 600 },  "visible": false },
+    { "tableName": "ASSAY",                "position": { "x": 400,  "y": 1200 }, "visible": false },
+    { "tableName": "FILE_ASSET",           "position": { "x": 800,  "y": 1200 }, "visible": true }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "_README": "SYSBIO-P001 enrolled in AMP-PD from 2015-03-15 to 2024-12-31, then in AMP-AD from 2019-06-01 to 2026-05-20. Overlap window 2019-06-01 to 2024-12-31. COHORT and COHORT_DEFINITION carry membership; OBSERVATION_PERIOD (not shown in this set) is a single merged span and does not encode study identity.",
+
+  "rows": [
+    { "table": "PERSON", "values": {
+      "person_id": "SYSBIO-P001",
+      "gender_concept_id": "8507",
+      "year_of_birth": "1953",
+      "race_concept_id": "8527",
+      "ethnicity_concept_id": "38003564"
+    }},
+    { "table": "COHORT_DEFINITION", "values": {
+      "cohort_definition_id": "1",
+      "cohort_definition_name": "AMP-PD enrolled participants",
+      "definition_type_concept_id": "32879",
+      "subject_concept_id": "1147314"
+    }},
+    { "table": "COHORT_DEFINITION", "values": {
+      "cohort_definition_id": "2",
+      "cohort_definition_name": "AMP-AD enrolled participants",
+      "definition_type_concept_id": "32879",
+      "subject_concept_id": "1147314"
+    }},
+    { "table": "COHORT", "values": {
+      "cohort_definition_id": "1",
+      "subject_id": "SYSBIO-P001",
+      "cohort_start_date": "2015-03-15",
+      "cohort_end_date": "2024-12-31"
+    }},
+    { "table": "COHORT", "values": {
+      "cohort_definition_id": "2",
+      "subject_id": "SYSBIO-P001",
+      "cohort_start_date": "2019-06-01",
+      "cohort_end_date": "2026-05-20"
+    }}
+  ]
+}

@@ -1,0 +1,68 @@
+3015746 [tsv-self-dup]
+  kept: {'name': 'Specimen source identified', 'vocabulary': 'LOINC', 'domain': 'Lab Test'}
+  also: {'name': 'Specimen source identified', 'vocabulary': 'LOINC', 'domain': 'Measurement'}
+
+3048520 [tsv-self-dup]
+  kept: {'name': 'Genomic source class [Type]', 'vocabulary': 'LOINC', 'domain': 'Lab Test'}
+  also: {'name': 'Genomic source class [Type]', 'vocabulary': 'LOINC', 'domain': 'Measurement'}
+
+36660247 [tsv-self-dup]
+  kept: {'name': 'Specimen Processing comment', 'vocabulary': 'LOINC', 'domain': 'Lab Test'}
+  also: {'name': 'Specimen Processing comment', 'vocabulary': 'LOINC', 'domain': 'Measurement'}
+
+3034932 [tsv-self-dup]
+  kept: {'name': 'Number of specimens received', 'vocabulary': 'LOINC', 'domain': 'Lab Test'}
+  also: {'name': 'Number of specimens received', 'vocabulary': 'LOINC', 'domain': 'Measurement'}
+
+44498217 [tsv-self-dup]
+  kept: {'name': 'blood', 'vocabulary': 'ICDO Topography', 'domain': 'SPECIMEN'}
+  also: {'name': 'Blood', 'vocabulary': 'ICDO3', 'domain': 'Spec Anatomic Site'}
+
+4303445 [tsv-self-dup]
+  kept: {'name': 'Research Data Collection', 'vocabulary': 'SNOMED', 'domain': 'Procedure'}
+  also: {'name': 'Research Data Collection', 'vocabulary': 'SNOMED', 'domain': 'Observation'}
+
+602279 [tsv-self-dup]
+  kept: {'name': 'Specimen Collection Procedure', 'vocabulary': 'SNOMED', 'domain': 'Observable Entity'}
+  also: {'name': 'Specimen Collection Procedure', 'vocabulary': 'SNOMED', 'domain': 'Observation'}
+
+38004259 [tsv-self-dup]
+  kept: {'name': 'Ambulatory Research Clinic / Center', 'vocabulary': 'NUCC', 'domain': 'Visit'}
+  also: {'name': 'Research Clinic/Center', 'vocabulary': 'NUCC', 'domain': 'Visit'}
+
+3015746 [tsv-self-dup]
+  kept: {'name': 'Specimen source identified', 'vocabulary': 'LOINC', 'domain': 'Lab Test'}
+  also: {'name': 'Specimen source identified', 'vocabulary': 'LOINC', 'domain': 'Measurement'}
+
+3048520 [tsv-self-dup]
+  kept: {'name': 'Genomic source class [Type]', 'vocabulary': 'LOINC', 'domain': 'Lab Test'}
+  also: {'name': 'Genomic source class [Type]', 'vocabulary': 'LOINC', 'domain': 'Measurement'}
+
+36660247 [tsv-self-dup]
+  kept: {'name': 'Specimen Processing comment', 'vocabulary': 'LOINC', 'domain': 'Lab Test'}
+  also: {'name': 'Specimen Processing comment', 'vocabulary': 'LOINC', 'domain': 'Measurement'}
+
+3034932 [tsv-self-dup]
+  kept: {'name': 'Number of specimens received', 'vocabulary': 'LOINC', 'domain': 'Lab Test'}
+  also: {'name': 'Number of specimens received', 'vocabulary': 'LOINC', 'domain': 'Measurement'}
+
+44498217 [tsv-self-dup]
+  kept: {'name': 'blood', 'vocabulary': 'ICDO Topography', 'domain': 'SPECIMEN'}
+  also: {'name': 'Blood', 'vocabulary': 'ICDO3', 'domain': 'Spec Anatomic Site'}
+
+3197418 [tsv-self-dup]
+  kept: {'name': 'Has Data Value', 'vocabulary': 'Nebraska Lexicon', 'domain': 'Attribute'}
+  also: {'name': 'Has Data Value', 'vocabulary': 'Nebraska Lexicon', 'domain': 'Observation'}
+
+3197658 [tsv-self-dup]
+  kept: {'name': 'Specimen Preparation Technique', 'vocabulary': 'Nebraska Lexicon', 'domain': 'Attribute'}
+  also: {'name': 'Specimen Preparation Technique', 'vocabulary': 'Nebraska Lexicon', 'domain': 'Observation'}
+
+44810921 [tsv-self-dup]
+  kept: {'name': 'Research study follow-up', 'vocabulary': 'Standard', 'domain': 'Procedure'}
+  also: {'name': 'Research study follow-up', 'vocabulary': 'Standard', 'domain': 'Observation'}
+
+4303445 [tsv-vs-md]
+  kept: {'name': 'Research Data Collection', 'vocabulary': 'SNOMED', 'domain': 'Procedure'}
+  also: {'name': 'Research data collection', 'vocabulary': 'SNOMED', 'domain': 'Observation'}
+

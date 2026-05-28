@@ -1,0 +1,16 @@
+{
+  "setId": "case_3_child_specimens",
+  "displayName": "Case 3: Child specimens — procedure-centric model with MEASUREMENT-based lineage",
+  "tables": [
+    { "tableName": "PROVIDER",             "position": { "x": 0,    "y": 0 },    "visible": true },
+    { "tableName": "PERSON",               "position": { "x": 400,  "y": 0 },    "visible": true },
+    { "tableName": "OBSERVATION",          "position": { "x": 800,  "y": 0 },    "visible": true },
+    { "tableName": "VISIT_OCCURRENCE",     "position": { "x": 1300, "y": 0 },    "visible": true },
+    { "tableName": "PROCEDURE_OCCURRENCE", "position": { "x": 400,  "y": 600 },  "visible": true },
+    { "tableName": "SPECIMEN",             "position": { "x": 800,  "y": 600 },  "visible": true },
+    { "tableName": "MEASUREMENT",          "position": { "x": 1300, "y": 600 },  "visible": true },
+    { "tableName": "FACT_RELATIONSHIP",    "position": { "x": 1800, "y": 600 },  "visible": true },
+    { "tableName": "ASSAY",                "position": { "x": 400,  "y": 1200 }, "visible": true },
+    { "tableName": "FILE_ASSET",           "position": { "x": 800,  "y": 1200 }, "visible": true }
+  ]
+}

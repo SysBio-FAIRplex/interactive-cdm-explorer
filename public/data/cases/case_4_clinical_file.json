@@ -1,0 +1,68 @@
+{
+  "_README": "Case 4: Clinical file with no assay — SYSBIO-P004 enrolled in AMP-AD Mayo Clinic Study v1.0. Clinical visit on 2021-08-15 produced clinical visit summary PDF F401. No specimen collected, no assay run, no MEASUREMENT or PROCEDURE rows. Demonstrates: the universal FILE_ASSET → OBSERVATION pattern works identically for clinical files (no assay context) as it does for assay-derived files; FILE_ASSET.assay_id is left empty (nullable FK) for clinical files; same per-file OBSERVATION + polymorphic FK pattern (2000000102) gives the clinical file the same governance as any other file. Set hides the unused tables (PROCEDURE_OCCURRENCE, SPECIMEN, MEASUREMENT, FACT_RELATIONSHIP, ASSAY) by default — toggle them on via the sidebar if you want to see them empty. PROVIDER.specialty_concept_id left empty — for clinical datasets a clinical specialty concept (e.g., Neurology, Neuropsychology) would be appropriate; current Concept Inventory has only genomics/imaging specialties (TBD).",
+
+  "rows": [
+    { "table": "PERSON", "values": {
+      "person_id": "SYSBIO-P004",
+      "gender_concept_id": "8532",
+      "year_of_birth": "1955",
+      "race_concept_id": "8527",
+      "ethnicity_concept_id": "38003564"
+    }},
+
+    { "table": "PROVIDER", "values": {
+      "provider_id": "PROV-AMPAD-MAYO",
+      "provider_name": "AMP-AD Mayo Clinic Study v1.0",
+      "provider_source_value": "AMP-AD-MAYO-v1.0"
+    }},
+
+    { "table": "OBSERVATION", "values": {
+      "observation_id": "OBS-MEM-P004",
+      "person_id": "SYSBIO-P004",
+      "observation_concept_id": "44816633",
+      "observation_date": "2021-08-15",
+      "value_as_string": "AMP-AD-MAYO-v1.0",
+      "provider_id": "PROV-AMPAD-MAYO"
+    }},
+
+    { "table": "OBSERVATION", "values": {
+      "observation_id": "OBS-ACCESS-P004",
+      "person_id": "SYSBIO-P004",
+      "observation_concept_id": "1761789",
+      "observation_date": "2021-08-15",
+      "value_as_string": "https://www.synapse.org/#!Synapse:syn3157268",
+      "provider_id": "PROV-AMPAD-MAYO"
+    }},
+
+    { "table": "VISIT_OCCURRENCE", "values": {
+      "visit_occurrence_id": "V-401",
+      "person_id": "SYSBIO-P004",
+      "visit_concept_id": "9202",
+      "visit_start_date": "2021-08-15",
+      "visit_end_date": "2021-08-15",
+      "provider_id": "PROV-AMPAD-MAYO"
+    }},
+
+    { "table": "FILE_ASSET", "values": {
+      "file_asset_id": "F401",
+      "assay_id": "",
+      "derived_from_file_asset_id": "",
+      "file_name": "SYSBIO-P004_clinical_visit_summary_2021-08-15.pdf",
+      "file_format": "pdf",
+      "file_role": "clinical_visit_summary",
+      "uri": "s3://amp-ad-clinical/MAYO/SYSBIO-P004_clinical_visit_summary_2021-08-15.pdf",
+      "access_level": "controlled"
+    }},
+
+    { "table": "OBSERVATION", "values": {
+      "observation_id": "OBS-FILE-F401",
+      "person_id": "SYSBIO-P004",
+      "observation_concept_id": "4303445",
+      "observation_date": "2021-08-15",
+      "visit_occurrence_id": "V-401",
+      "obs_event_field_concept_id": "2000000102",
+      "observation_event_id": "F401",
+      "provider_id": "PROV-AMPAD-MAYO"
+    }}
+  ]
+}

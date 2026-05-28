@@ -1,0 +1,98 @@
+{
+  "_README": "The complete linkage chain. SYSBIO-P001 visits the clinic on 2020-06-15 (V001). During that visit a specimen collection procedure (PROC001) is performed, producing whole blood specimen SPEC001. A specimen-volume MEASUREMENT row (MEAS001) records 10 mL collected; it points at PROC001 via the polymorphic FK (meas_event_field_concept_id = 1147140, measurement_event_id = PROC001). FACT_RELATIONSHIP row FR001 ties SPEC001 to MEAS001 with relationship_concept_id = 32669 (Has specimen). Later, the specimen is processed in snRNAseq assay A001. An OBSERVATION row OBS001 marks the assay event for the person; it points at A001 via the polymorphic FK (obs_event_field_concept_id = 2000000101, observation_event_id = A001). A001 produces three primary files (F101, F102, F103) linked via FILE_ASSET.assay_id. To trace any file back to the donor: FILE_ASSET -> ASSAY via assay_id, ASSAY <- OBSERVATION via polymorphic FK, OBSERVATION -> PERSON via person_id. To trace any file back to a specimen: continue from OBSERVATION through visit_occurrence_id to MEASUREMENT (same visit), then through FACT_RELATIONSHIP to SPECIMEN.",
+
+  "rows": [
+    { "table": "PERSON", "values": {
+      "person_id": "SYSBIO-P001",
+      "gender_concept_id": "8507",
+      "year_of_birth": "1953",
+      "race_concept_id": "8527",
+      "ethnicity_concept_id": "38003564"
+    }},
+    { "table": "VISIT_OCCURRENCE", "values": {
+      "visit_occurrence_id": "V001",
+      "person_id": "SYSBIO-P001",
+      "visit_concept_id": "32036",
+      "visit_start_date": "2020-06-15",
+      "visit_end_date": "2020-06-15"
+    }},
+    { "table": "PROCEDURE_OCCURRENCE", "values": {
+      "procedure_occurrence_id": "PROC001",
+      "person_id": "SYSBIO-P001",
+      "visit_occurrence_id": "V001",
+      "procedure_concept_id": "4070456",
+      "procedure_date": "2020-06-15",
+      "quantity": "1"
+    }},
+    { "table": "SPECIMEN", "values": {
+      "specimen_id": "SPEC001",
+      "person_id": "SYSBIO-P001",
+      "specimen_concept_id": "4132672",
+      "specimen_date": "2020-06-15",
+      "quantity": "10",
+      "unit_concept_id": "8587"
+    }},
+    { "table": "MEASUREMENT", "values": {
+      "measurement_id": "MEAS001",
+      "person_id": "SYSBIO-P001",
+      "measurement_concept_id": "3015746",
+      "measurement_date": "2020-06-15",
+      "visit_occurrence_id": "V001",
+      "meas_event_field_concept_id": "1147140",
+      "measurement_event_id": "PROC001"
+    }},
+    { "table": "FACT_RELATIONSHIP", "values": {
+      "domain_concept_id_1": "36",
+      "fact_id_1": "SPEC001",
+      "domain_concept_id_2": "21",
+      "fact_id_2": "MEAS001",
+      "relationship_concept_id": "32669"
+    }},
+    { "table": "OBSERVATION", "values": {
+      "observation_id": "OBS001",
+      "person_id": "SYSBIO-P001",
+      "observation_concept_id": "4303445",
+      "observation_date": "2020-06-20",
+      "visit_occurrence_id": "V001",
+      "obs_event_field_concept_id": "2000000101",
+      "observation_event_id": "A001"
+    }},
+    { "table": "ASSAY", "values": {
+      "assay_id": "A001",
+      "assay_type": "snRNAseq",
+      "platform": "10x Chromium v3",
+      "suspension_type": "single-nucleus",
+      "analyte_type": "RNA"
+    }},
+    { "table": "FILE_ASSET", "values": {
+      "file_asset_id": "F101",
+      "assay_id": "A001",
+      "derived_from_file_asset_id": "",
+      "file_name": "A001_R1.fastq.gz",
+      "file_format": "fastq.gz",
+      "file_role": "primary_sequence",
+      "uri": "s3://amp-omics/A001/A001_R1.fastq.gz",
+      "access_level": "controlled"
+    }},
+    { "table": "FILE_ASSET", "values": {
+      "file_asset_id": "F102",
+      "assay_id": "A001",
+      "derived_from_file_asset_id": "",
+      "file_name": "A001_R2.fastq.gz",
+      "file_format": "fastq.gz",
+      "file_role": "primary_sequence",
+      "uri": "s3://amp-omics/A001/A001_R2.fastq.gz",
+      "access_level": "controlled"
+    }},
+    { "table": "FILE_ASSET", "values": {
+      "file_asset_id": "F103",
+      "assay_id": "A001",
+      "derived_from_file_asset_id": "F101",
+      "file_name": "A001_matrix.h5",
+      "file_format": "h5",
+      "file_role": "count_matrix_filtered",
+      "uri": "s3://amp-omics/A001/A001_matrix.h5",
+      "access_level": "controlled"
+    }}
+  ]
+}

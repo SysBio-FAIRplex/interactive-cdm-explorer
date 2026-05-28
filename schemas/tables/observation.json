@@ -1,0 +1,118 @@
+{
+  "tableName": "OBSERVATION",
+  "primaryKey": "observation_id",
+  "columns": [
+    {
+      "name": "observation_id",
+      "type": "integer",
+      "isPK": true
+    },
+    {
+      "name": "person_id",
+      "type": "integer",
+      "fk": {
+        "table": "PERSON",
+        "column": "person_id"
+      }
+    },
+    {
+      "name": "observation_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "observation_date",
+      "type": "date"
+    },
+    {
+      "name": "observation_datetime",
+      "type": "timestamp"
+    },
+    {
+      "name": "observation_type_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "value_as_number",
+      "type": "numeric"
+    },
+    {
+      "name": "value_as_string",
+      "type": "varchar"
+    },
+    {
+      "name": "value_as_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "qualifier_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "unit_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "provider_id",
+      "type": "integer",
+      "fk": {
+        "table": "PROVIDER",
+        "column": "provider_id"
+      }
+    },
+    {
+      "name": "visit_occurrence_id",
+      "type": "integer",
+      "fk": {
+        "table": "VISIT_OCCURRENCE",
+        "column": "visit_occurrence_id"
+      }
+    },
+    {
+      "name": "visit_detail_id",
+      "type": "integer",
+      "fk": {
+        "table": "VISIT_DETAIL",
+        "column": "visit_detail_id"
+      }
+    },
+    {
+      "name": "observation_source_value",
+      "type": "varchar"
+    },
+    {
+      "name": "observation_source_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "unit_source_value",
+      "type": "varchar"
+    },
+    {
+      "name": "qualifier_source_value",
+      "type": "varchar"
+    },
+    {
+      "name": "value_source_value",
+      "type": "varchar"
+    },
+    {
+      "name": "observation_event_id",
+      "type": "bigint",
+      "polymorphicFK": {
+        "role": "event_id",
+        "resolverColumn": "obs_event_field_concept_id"
+      }
+    },
+    {
+      "name": "obs_event_field_concept_id",
+      "type": "integer",
+      "polymorphicFK": {
+        "role": "field_resolver",
+        "eventColumn": "observation_event_id"
+      }
+    }
+  ],
+  "patientAttribution": {
+    "via": "direct"
+  }
+}

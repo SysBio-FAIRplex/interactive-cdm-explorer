@@ -1,0 +1,8 @@
+{
+  "setId": "case_derived_files",
+  "displayName": "Case 2: Derived files via self-FK chain",
+  "tables": [
+    { "tableName": "ASSAY",      "position": { "x": 0,   "y": 0 }, "visible": true },
+    { "tableName": "FILE_ASSET", "position": { "x": 500, "y": 0 }, "visible": true }
+  ]
+}

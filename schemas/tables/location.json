@@ -1,0 +1,58 @@
+{
+  "tableName": "LOCATION",
+  "primaryKey": "location_id",
+  "columns": [
+    {
+      "name": "location_id",
+      "type": "integer",
+      "isPK": true
+    },
+    {
+      "name": "address_1",
+      "type": "varchar"
+    },
+    {
+      "name": "address_2",
+      "type": "varchar"
+    },
+    {
+      "name": "city",
+      "type": "varchar"
+    },
+    {
+      "name": "state",
+      "type": "varchar"
+    },
+    {
+      "name": "zip",
+      "type": "varchar"
+    },
+    {
+      "name": "county",
+      "type": "varchar"
+    },
+    {
+      "name": "location_source_value",
+      "type": "varchar"
+    },
+    {
+      "name": "country_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "country_source_value",
+      "type": "varchar"
+    },
+    {
+      "name": "latitude",
+      "type": "numeric"
+    },
+    {
+      "name": "longitude",
+      "type": "numeric"
+    }
+  ],
+  "patientAttribution": {
+    "via": "global"
+  }
+}

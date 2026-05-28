@@ -1,0 +1,45 @@
+{
+  "tableName": "FACT_RELATIONSHIP",
+  "primaryKey": null,
+  "columns": [
+    {
+      "name": "domain_concept_id_1",
+      "type": "integer",
+      "domainFK": {
+        "role": "domain_resolver",
+        "factColumn": "fact_id_1"
+      }
+    },
+    {
+      "name": "fact_id_1",
+      "type": "integer",
+      "domainFK": {
+        "role": "fact_id",
+        "resolverColumn": "domain_concept_id_1"
+      }
+    },
+    {
+      "name": "domain_concept_id_2",
+      "type": "integer",
+      "domainFK": {
+        "role": "domain_resolver",
+        "factColumn": "fact_id_2"
+      }
+    },
+    {
+      "name": "fact_id_2",
+      "type": "integer",
+      "domainFK": {
+        "role": "fact_id",
+        "resolverColumn": "domain_concept_id_2"
+      }
+    },
+    {
+      "name": "relationship_concept_id",
+      "type": "integer"
+    }
+  ],
+  "patientAttribution": {
+    "via": "fact_relationship"
+  }
+}

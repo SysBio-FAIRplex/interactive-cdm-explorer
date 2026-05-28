@@ -1,0 +1,34 @@
+{
+  "tableName": "COHORT",
+  "primaryKey": null,
+  "columns": [
+    {
+      "name": "cohort_definition_id",
+      "type": "integer",
+      "fk": {
+        "table": "COHORT_DEFINITION",
+        "column": "cohort_definition_id"
+      }
+    },
+    {
+      "name": "subject_id",
+      "type": "integer",
+      "fk": {
+        "table": "PERSON",
+        "column": "person_id"
+      }
+    },
+    {
+      "name": "cohort_start_date",
+      "type": "date"
+    },
+    {
+      "name": "cohort_end_date",
+      "type": "date"
+    }
+  ],
+  "patientAttribution": {
+    "via": "direct",
+    "column": "subject_id"
+  }
+}

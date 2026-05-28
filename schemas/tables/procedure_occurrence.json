@@ -1,0 +1,90 @@
+{
+  "tableName": "PROCEDURE_OCCURRENCE",
+  "primaryKey": "procedure_occurrence_id",
+  "columns": [
+    {
+      "name": "procedure_occurrence_id",
+      "type": "integer",
+      "isPK": true
+    },
+    {
+      "name": "person_id",
+      "type": "integer",
+      "fk": {
+        "table": "PERSON",
+        "column": "person_id"
+      }
+    },
+    {
+      "name": "procedure_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "procedure_date",
+      "type": "date"
+    },
+    {
+      "name": "procedure_datetime",
+      "type": "timestamp"
+    },
+    {
+      "name": "procedure_end_date",
+      "type": "date"
+    },
+    {
+      "name": "procedure_end_datetime",
+      "type": "timestamp"
+    },
+    {
+      "name": "procedure_type_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "modifier_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "quantity",
+      "type": "integer"
+    },
+    {
+      "name": "provider_id",
+      "type": "integer",
+      "fk": {
+        "table": "PROVIDER",
+        "column": "provider_id"
+      }
+    },
+    {
+      "name": "visit_occurrence_id",
+      "type": "integer",
+      "fk": {
+        "table": "VISIT_OCCURRENCE",
+        "column": "visit_occurrence_id"
+      }
+    },
+    {
+      "name": "visit_detail_id",
+      "type": "integer",
+      "fk": {
+        "table": "VISIT_DETAIL",
+        "column": "visit_detail_id"
+      }
+    },
+    {
+      "name": "procedure_source_value",
+      "type": "varchar"
+    },
+    {
+      "name": "procedure_source_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "modifier_source_value",
+      "type": "varchar"
+    }
+  ],
+  "patientAttribution": {
+    "via": "direct"
+  }
+}

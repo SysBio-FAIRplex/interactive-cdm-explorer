@@ -1,0 +1,94 @@
+{
+  "tableName": "VISIT_OCCURRENCE",
+  "primaryKey": "visit_occurrence_id",
+  "columns": [
+    {
+      "name": "visit_occurrence_id",
+      "type": "integer",
+      "isPK": true
+    },
+    {
+      "name": "person_id",
+      "type": "integer",
+      "fk": {
+        "table": "PERSON",
+        "column": "person_id"
+      }
+    },
+    {
+      "name": "visit_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "visit_start_date",
+      "type": "date"
+    },
+    {
+      "name": "visit_start_datetime",
+      "type": "timestamp"
+    },
+    {
+      "name": "visit_end_date",
+      "type": "date"
+    },
+    {
+      "name": "visit_end_datetime",
+      "type": "timestamp"
+    },
+    {
+      "name": "visit_type_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "provider_id",
+      "type": "integer",
+      "fk": {
+        "table": "PROVIDER",
+        "column": "provider_id"
+      }
+    },
+    {
+      "name": "care_site_id",
+      "type": "integer",
+      "fk": {
+        "table": "CARE_SITE",
+        "column": "care_site_id"
+      }
+    },
+    {
+      "name": "visit_source_value",
+      "type": "varchar"
+    },
+    {
+      "name": "visit_source_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "admitted_from_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "admitted_from_source_value",
+      "type": "varchar"
+    },
+    {
+      "name": "discharged_to_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "discharged_to_source_value",
+      "type": "varchar"
+    },
+    {
+      "name": "preceding_visit_occurrence_id",
+      "type": "integer",
+      "fk": {
+        "table": "VISIT_OCCURRENCE",
+        "column": "visit_occurrence_id"
+      }
+    }
+  ],
+  "patientAttribution": {
+    "via": "direct"
+  }
+}

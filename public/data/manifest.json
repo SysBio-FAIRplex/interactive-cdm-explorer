@@ -1,0 +1,8 @@
+{
+  "name": "Case 1: Clinical file (auto-loaded)",
+  "patients": {
+    "path": "patients",
+    "files": ["case_clinical_file.json"]
+  },
+  "generated": "2026-05-26"
+}

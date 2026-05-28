@@ -1,0 +1,110 @@
+{
+  "tableName": "VISIT_DETAIL",
+  "primaryKey": "visit_detail_id",
+  "columns": [
+    {
+      "name": "visit_detail_id",
+      "type": "integer",
+      "isPK": true
+    },
+    {
+      "name": "person_id",
+      "type": "integer",
+      "fk": {
+        "table": "PERSON",
+        "column": "person_id"
+      }
+    },
+    {
+      "name": "visit_detail_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "visit_detail_start_date",
+      "type": "date"
+    },
+    {
+      "name": "visit_detail_start_datetime",
+      "type": "timestamp"
+    },
+    {
+      "name": "visit_detail_end_date",
+      "type": "date"
+    },
+    {
+      "name": "visit_detail_end_datetime",
+      "type": "timestamp"
+    },
+    {
+      "name": "visit_detail_type_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "provider_id",
+      "type": "integer",
+      "fk": {
+        "table": "PROVIDER",
+        "column": "provider_id"
+      }
+    },
+    {
+      "name": "care_site_id",
+      "type": "integer",
+      "fk": {
+        "table": "CARE_SITE",
+        "column": "care_site_id"
+      }
+    },
+    {
+      "name": "visit_detail_source_value",
+      "type": "varchar"
+    },
+    {
+      "name": "visit_detail_source_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "admitted_from_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "admitted_from_source_value",
+      "type": "varchar"
+    },
+    {
+      "name": "discharged_to_source_value",
+      "type": "varchar"
+    },
+    {
+      "name": "discharged_to_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "preceding_visit_detail_id",
+      "type": "integer",
+      "fk": {
+        "table": "VISIT_DETAIL",
+        "column": "visit_detail_id"
+      }
+    },
+    {
+      "name": "parent_visit_detail_id",
+      "type": "integer",
+      "fk": {
+        "table": "VISIT_DETAIL",
+        "column": "visit_detail_id"
+      }
+    },
+    {
+      "name": "visit_occurrence_id",
+      "type": "integer",
+      "fk": {
+        "table": "VISIT_OCCURRENCE",
+        "column": "visit_occurrence_id"
+      }
+    }
+  ],
+  "patientAttribution": {
+    "via": "direct"
+  }
+}

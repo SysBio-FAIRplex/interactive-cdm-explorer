@@ -1,0 +1,38 @@
+{
+  "tableName": "CARE_SITE",
+  "primaryKey": "care_site_id",
+  "columns": [
+    {
+      "name": "care_site_id",
+      "type": "integer",
+      "isPK": true
+    },
+    {
+      "name": "care_site_name",
+      "type": "varchar"
+    },
+    {
+      "name": "place_of_service_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "location_id",
+      "type": "integer",
+      "fk": {
+        "table": "LOCATION",
+        "column": "location_id"
+      }
+    },
+    {
+      "name": "care_site_source_value",
+      "type": "varchar"
+    },
+    {
+      "name": "place_of_service_source_value",
+      "type": "varchar"
+    }
+  ],
+  "patientAttribution": {
+    "via": "global"
+  }
+}

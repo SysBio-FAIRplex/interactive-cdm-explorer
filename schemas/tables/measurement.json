@@ -1,0 +1,126 @@
+{
+  "tableName": "MEASUREMENT",
+  "primaryKey": "measurement_id",
+  "columns": [
+    {
+      "name": "measurement_id",
+      "type": "integer",
+      "isPK": true
+    },
+    {
+      "name": "person_id",
+      "type": "integer",
+      "fk": {
+        "table": "PERSON",
+        "column": "person_id"
+      }
+    },
+    {
+      "name": "measurement_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "measurement_date",
+      "type": "date"
+    },
+    {
+      "name": "measurement_datetime",
+      "type": "timestamp"
+    },
+    {
+      "name": "measurement_time",
+      "type": "varchar"
+    },
+    {
+      "name": "measurement_type_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "operator_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "value_as_number",
+      "type": "numeric"
+    },
+    {
+      "name": "value_as_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "unit_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "range_low",
+      "type": "numeric"
+    },
+    {
+      "name": "range_high",
+      "type": "numeric"
+    },
+    {
+      "name": "provider_id",
+      "type": "integer",
+      "fk": {
+        "table": "PROVIDER",
+        "column": "provider_id"
+      }
+    },
+    {
+      "name": "visit_occurrence_id",
+      "type": "integer",
+      "fk": {
+        "table": "VISIT_OCCURRENCE",
+        "column": "visit_occurrence_id"
+      }
+    },
+    {
+      "name": "visit_detail_id",
+      "type": "integer",
+      "fk": {
+        "table": "VISIT_DETAIL",
+        "column": "visit_detail_id"
+      }
+    },
+    {
+      "name": "measurement_source_value",
+      "type": "varchar"
+    },
+    {
+      "name": "measurement_source_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "unit_source_value",
+      "type": "varchar"
+    },
+    {
+      "name": "unit_source_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "value_source_value",
+      "type": "varchar"
+    },
+    {
+      "name": "measurement_event_id",
+      "type": "bigint",
+      "polymorphicFK": {
+        "role": "event_id",
+        "resolverColumn": "meas_event_field_concept_id"
+      }
+    },
+    {
+      "name": "meas_event_field_concept_id",
+      "type": "integer",
+      "polymorphicFK": {
+        "role": "field_resolver",
+        "eventColumn": "measurement_event_id"
+      }
+    }
+  ],
+  "patientAttribution": {
+    "via": "direct"
+  }
+}

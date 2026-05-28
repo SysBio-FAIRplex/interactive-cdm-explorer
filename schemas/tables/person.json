@@ -1,0 +1,94 @@
+{
+  "tableName": "PERSON",
+  "primaryKey": "person_id",
+  "columns": [
+    {
+      "name": "person_id",
+      "type": "integer",
+      "isPK": true
+    },
+    {
+      "name": "gender_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "year_of_birth",
+      "type": "integer"
+    },
+    {
+      "name": "month_of_birth",
+      "type": "integer"
+    },
+    {
+      "name": "day_of_birth",
+      "type": "integer"
+    },
+    {
+      "name": "birth_datetime",
+      "type": "timestamp"
+    },
+    {
+      "name": "race_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "ethnicity_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "location_id",
+      "type": "integer",
+      "fk": {
+        "table": "LOCATION",
+        "column": "location_id"
+      }
+    },
+    {
+      "name": "provider_id",
+      "type": "integer",
+      "fk": {
+        "table": "PROVIDER",
+        "column": "provider_id"
+      }
+    },
+    {
+      "name": "care_site_id",
+      "type": "integer",
+      "fk": {
+        "table": "CARE_SITE",
+        "column": "care_site_id"
+      }
+    },
+    {
+      "name": "person_source_value",
+      "type": "varchar"
+    },
+    {
+      "name": "gender_source_value",
+      "type": "varchar"
+    },
+    {
+      "name": "gender_source_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "race_source_value",
+      "type": "varchar"
+    },
+    {
+      "name": "race_source_concept_id",
+      "type": "integer"
+    },
+    {
+      "name": "ethnicity_source_value",
+      "type": "varchar"
+    },
+    {
+      "name": "ethnicity_source_concept_id",
+      "type": "integer"
+    }
+  ],
+  "patientAttribution": {
+    "via": "direct"
+  }
+}

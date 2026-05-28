@@ -1,0 +1,11 @@
+{
+  "tableName": "ASSAY",
+  "primaryKey": "assay_id",
+  "columns": [
+    { "name": "assay_id", "type": "varchar", "isPK": true },
+    { "name": "assay_type", "type": "varchar" },
+    { "name": "platform", "type": "varchar" },
+    { "name": "suspension_type", "type": "varchar" },
+    { "name": "analyte_type", "type": "varchar" }
+  ]
+}

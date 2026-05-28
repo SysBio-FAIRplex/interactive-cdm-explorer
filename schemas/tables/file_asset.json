@@ -1,0 +1,14 @@
+{
+  "tableName": "FILE_ASSET",
+  "primaryKey": "file_asset_id",
+  "columns": [
+    { "name": "file_asset_id", "type": "varchar", "isPK": true },
+    { "name": "assay_id", "type": "varchar", "fk": { "table": "ASSAY", "column": "assay_id" } },
+    { "name": "derived_from_file_asset_id", "type": "varchar", "fk": { "table": "FILE_ASSET", "column": "file_asset_id" } },
+    { "name": "file_name", "type": "varchar" },
+    { "name": "file_format", "type": "varchar" },
+    { "name": "file_role", "type": "varchar" },
+    { "name": "uri", "type": "varchar" },
+    { "name": "access_level", "type": "varchar" }
+  ]
+}

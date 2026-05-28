@@ -1,0 +1,98 @@
+{
+  "fieldConceptIdMap": {
+    "1147026": {
+      "table": "PERSON",
+      "column": "person_id"
+    },
+    "1147070": {
+      "table": "VISIT_OCCURRENCE",
+      "column": "visit_occurrence_id"
+    },
+    "1147624": {
+      "table": "VISIT_DETAIL",
+      "column": "visit_detail_id"
+    },
+    "1147127": {
+      "table": "CONDITION_OCCURRENCE",
+      "column": "condition_occurrence_id"
+    },
+    "1147082": {
+      "table": "PROCEDURE_OCCURRENCE",
+      "column": "procedure_occurrence_id"
+    },
+    "1147138": {
+      "table": "MEASUREMENT",
+      "column": "measurement_id"
+    },
+    "1147165": {
+      "table": "OBSERVATION",
+      "column": "observation_id"
+    },
+    "1147156": {
+      "table": "NOTE",
+      "column": "note_id"
+    },
+    "1147049": {
+      "table": "SPECIMEN",
+      "column": "specimen_id"
+    },
+    "798885": {
+      "table": "EPISODE",
+      "column": "episode_id"
+    },
+    "1147195": {
+      "table": "CARE_SITE",
+      "column": "care_site_id"
+    },
+    "1147187": {
+      "table": "LOCATION",
+      "column": "location_id"
+    },
+    "1147295": {
+      "table": "CONDITION_ERA",
+      "column": "condition_era_id"
+    },
+    "756314": {
+      "table": "METADATA",
+      "column": "metadata_id"
+    },
+    "1147004": {
+      "table": "COHORT_DEFINITION",
+      "column": "cohort_definition_id"
+    },
+    "2000000101": {
+      "table": "ASSAY",
+      "column": "assay_id"
+    },
+    "2000000102": {
+      "table": "FILE_ASSET",
+      "column": "file_asset_id"
+    }
+  },
+  "domainConceptIdMap": {
+    "19": {
+      "table": "CONDITION_OCCURRENCE",
+      "column": "condition_occurrence_id"
+    },
+    "10": {
+      "table": "PROCEDURE_OCCURRENCE",
+      "column": "procedure_occurrence_id"
+    },
+    "21": {
+      "table": "MEASUREMENT",
+      "column": "measurement_id"
+    },
+    "27": {
+      "table": "OBSERVATION",
+      "column": "observation_id"
+    },
+    "5085": {
+      "table": "NOTE",
+      "column": "note_id"
+    },
+    "36": {
+      "table": "SPECIMEN",
+      "column": "specimen_id"
+    }
+  }
+}

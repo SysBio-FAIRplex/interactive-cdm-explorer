@@ -1,0 +1,36 @@
+{
+  "tableName": "CDM_SOURCE",
+  "primaryKey": "dataset_id",
+  "columns": [
+    {
+      "name": "dataset_id",
+      "type": "varchar",
+      "isPK": true
+    },
+    {
+      "name": "dataset_name",
+      "type": "varchar"
+    },
+    {
+      "name": "program",
+      "type": "varchar"
+    },
+    {
+      "name": "release_version",
+      "type": "varchar"
+    },
+    {
+      "name": "source_description",
+      "type": "text"
+    },
+    {
+      "name": "cdm_version",
+      "type": "varchar"
+    }
+  ],
+  "patientAttribution": {
+    "via": "shared_fk",
+    "column": "dataset_id",
+    "throughTable": "ASSAY"
+  }
+}

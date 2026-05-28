@@ -1,0 +1,118 @@
+{
+  "_README": "Three specimens from SYSBIO-P001's brain (prefrontal cortex, hippocampus, cerebellum) are multiplexed into a single snRNAseq run (A002). Each specimen gets its own MEASUREMENT and FACT_RELATIONSHIP row, but they converge on a single OBSERVATION pointing at the single ASSAY. The multiplexing is captured by the N-to-1 cardinality from SPECIMEN/MEASUREMENT/FACT_RELATIONSHIP into the shared OBSERVATION (via shared visit_occurrence_id) and ASSAY. Demultiplexing back to individual specimens happens by joining MEASUREMENT to FACT_RELATIONSHIP to SPECIMEN.",
+
+  "rows": [
+    { "table": "PERSON", "values": {
+      "person_id": "SYSBIO-P001",
+      "gender_concept_id": "8507",
+      "year_of_birth": "1953",
+      "race_concept_id": "8527",
+      "ethnicity_concept_id": "38003564"
+    }},
+    { "table": "SPECIMEN", "values": {
+      "specimen_id": "SPEC010",
+      "person_id": "SYSBIO-P001",
+      "specimen_concept_id": "4112328",
+      "anatomic_site_concept_id": "4225677",
+      "specimen_date": "2024-11-04"
+    }},
+    { "table": "SPECIMEN", "values": {
+      "specimen_id": "SPEC011",
+      "person_id": "SYSBIO-P001",
+      "specimen_concept_id": "4112328",
+      "anatomic_site_concept_id": "4022087",
+      "specimen_date": "2024-11-04"
+    }},
+    { "table": "SPECIMEN", "values": {
+      "specimen_id": "SPEC012",
+      "person_id": "SYSBIO-P001",
+      "specimen_concept_id": "4112328",
+      "anatomic_site_concept_id": "4133058",
+      "specimen_date": "2024-11-04"
+    }},
+    { "table": "MEASUREMENT", "values": {
+      "measurement_id": "MEAS010",
+      "person_id": "SYSBIO-P001",
+      "measurement_concept_id": "3015746",
+      "measurement_date": "2024-11-04",
+      "visit_occurrence_id": "V010",
+      "meas_event_field_concept_id": "1147049",
+      "measurement_event_id": "SPEC010"
+    }},
+    { "table": "MEASUREMENT", "values": {
+      "measurement_id": "MEAS011",
+      "person_id": "SYSBIO-P001",
+      "measurement_concept_id": "3015746",
+      "measurement_date": "2024-11-04",
+      "visit_occurrence_id": "V010",
+      "meas_event_field_concept_id": "1147049",
+      "measurement_event_id": "SPEC011"
+    }},
+    { "table": "MEASUREMENT", "values": {
+      "measurement_id": "MEAS012",
+      "person_id": "SYSBIO-P001",
+      "measurement_concept_id": "3015746",
+      "measurement_date": "2024-11-04",
+      "visit_occurrence_id": "V010",
+      "meas_event_field_concept_id": "1147049",
+      "measurement_event_id": "SPEC012"
+    }},
+    { "table": "FACT_RELATIONSHIP", "values": {
+      "domain_concept_id_1": "36",
+      "fact_id_1": "SPEC010",
+      "domain_concept_id_2": "21",
+      "fact_id_2": "MEAS010",
+      "relationship_concept_id": "32669"
+    }},
+    { "table": "FACT_RELATIONSHIP", "values": {
+      "domain_concept_id_1": "36",
+      "fact_id_1": "SPEC011",
+      "domain_concept_id_2": "21",
+      "fact_id_2": "MEAS011",
+      "relationship_concept_id": "32669"
+    }},
+    { "table": "FACT_RELATIONSHIP", "values": {
+      "domain_concept_id_1": "36",
+      "fact_id_1": "SPEC012",
+      "domain_concept_id_2": "21",
+      "fact_id_2": "MEAS012",
+      "relationship_concept_id": "32669"
+    }},
+    { "table": "OBSERVATION", "values": {
+      "observation_id": "OBS010",
+      "person_id": "SYSBIO-P001",
+      "observation_concept_id": "4303445",
+      "observation_date": "2024-11-15",
+      "visit_occurrence_id": "V010",
+      "obs_event_field_concept_id": "2000000101",
+      "observation_event_id": "A002"
+    }},
+    { "table": "ASSAY", "values": {
+      "assay_id": "A002",
+      "assay_type": "snRNAseq",
+      "platform": "10x Chromium v3 (multiplexed)",
+      "suspension_type": "single-nucleus",
+      "analyte_type": "RNA"
+    }},
+    { "table": "FILE_ASSET", "values": {
+      "file_asset_id": "F201",
+      "assay_id": "A002",
+      "derived_from_file_asset_id": "",
+      "file_name": "A002_pooled.fastq.gz",
+      "file_format": "fastq.gz",
+      "file_role": "primary_sequence_pooled",
+      "uri": "s3://amp-omics/A002/A002_pooled.fastq.gz",
+      "access_level": "controlled"
+    }},
+    { "table": "FILE_ASSET", "values": {
+      "file_asset_id": "F202",
+      "assay_id": "A002",
+      "derived_from_file_asset_id": "F201",
+      "file_name": "A002_demultiplexed.h5ad",
+      "file_format": "h5ad",
+      "file_role": "demultiplexed_analysis",
+      "uri": "s3://amp-omics/A002/A002_demultiplexed.h5ad",
+      "access_level": "controlled"
+    }}
+  ]
+}

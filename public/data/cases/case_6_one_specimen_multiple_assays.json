@@ -1,0 +1,368 @@
+{
+  "_README": "Case 6: One specimen, multiple assays \u2014 SYSBIO-P008 enrolled in AMP-PD Multi-omics v1.0. Blood collected 2023-03-15 (PROC-601 at V-601), producing parent specimen SPEC-601. Same specimen sent to lab and analyzed via TWO distinct assays in separate lab sessions: snRNAseq A601 (run 2023-03-22 at V-610) and WGS A602 (run 2023-03-24 at V-611). Each assay produces 3 files. Demonstrates: ONE specimen serving multiple downstream assays; separate visit per assay-run lab session (clean disambiguation, no shared-visit ambiguity); two MEASUREMENT rows each linked to SPEC-601 via FACT_RELATIONSHIP but distinguishable by their procedure linkage (polymorphic FK 1147140); two ASSAY rows, two file groups, two sets of per-file OBSERVATIONs. Design choice flagged: architecture handles 'multiple assays at same visit' but creates disambiguation challenges when multiple MEAS rows share a visit_occurrence_id and a specimen target. Cleanest pattern is ONE visit per assay-run lab session, even when 'same week' in practice. If true same-visit modeling needed, future addition (direct ASSAY\u2194MEASUREMENT FACT_RELATIONSHIP or PROCEDURE.assay_id extension) would resolve.",
+  "rows": [
+    {
+      "table": "PERSON",
+      "values": {
+        "person_id": "SYSBIO-P008",
+        "gender_concept_id": "8507",
+        "year_of_birth": "1956",
+        "race_concept_id": "8527",
+        "ethnicity_concept_id": "38003564"
+      }
+    },
+    {
+      "table": "PROVIDER",
+      "values": {
+        "provider_id": "PROV-AMPPD-MULTIOMICS",
+        "provider_name": "AMP-PD Multi-omics v1.0",
+        "specialty_concept_id": "32416",
+        "provider_source_value": "AMP-PD-MULTIOMICS-v1.0"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-MEM-P008",
+        "person_id": "SYSBIO-P008",
+        "observation_concept_id": "44816633",
+        "observation_date": "2023-03-15",
+        "value_as_string": "AMP-PD-MULTIOMICS-v1.0",
+        "provider_id": "PROV-AMPPD-MULTIOMICS"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-ACCESS-P008",
+        "person_id": "SYSBIO-P008",
+        "observation_concept_id": "1761789",
+        "observation_date": "2023-03-15",
+        "value_as_string": "https://amp-pd.org/multi-omics-access",
+        "provider_id": "PROV-AMPPD-MULTIOMICS"
+      }
+    },
+    {
+      "table": "VISIT_OCCURRENCE",
+      "values": {
+        "visit_occurrence_id": "V-601",
+        "person_id": "SYSBIO-P008",
+        "visit_concept_id": "32036",
+        "visit_start_date": "2023-03-15",
+        "visit_end_date": "2023-03-15",
+        "provider_id": "PROV-AMPPD-MULTIOMICS"
+      }
+    },
+    {
+      "table": "VISIT_OCCURRENCE",
+      "values": {
+        "visit_occurrence_id": "V-610",
+        "person_id": "SYSBIO-P008",
+        "visit_concept_id": "32036",
+        "visit_start_date": "2023-03-22",
+        "visit_end_date": "2023-03-22",
+        "provider_id": "PROV-AMPPD-MULTIOMICS"
+      }
+    },
+    {
+      "table": "VISIT_OCCURRENCE",
+      "values": {
+        "visit_occurrence_id": "V-611",
+        "person_id": "SYSBIO-P008",
+        "visit_concept_id": "32036",
+        "visit_start_date": "2023-03-24",
+        "visit_end_date": "2023-03-24",
+        "provider_id": "PROV-AMPPD-MULTIOMICS"
+      }
+    },
+    {
+      "table": "PROCEDURE_OCCURRENCE",
+      "values": {
+        "procedure_occurrence_id": "PROC-601",
+        "person_id": "SYSBIO-P008",
+        "procedure_concept_id": "4070456",
+        "procedure_date": "2023-03-15",
+        "visit_occurrence_id": "V-601",
+        "provider_id": "PROV-AMPPD-MULTIOMICS"
+      }
+    },
+    {
+      "table": "PROCEDURE_OCCURRENCE",
+      "values": {
+        "procedure_occurrence_id": "PROC-610",
+        "person_id": "SYSBIO-P008",
+        "procedure_concept_id": "4269026",
+        "procedure_date": "2023-03-22",
+        "visit_occurrence_id": "V-610",
+        "provider_id": "PROV-AMPPD-MULTIOMICS"
+      }
+    },
+    {
+      "table": "PROCEDURE_OCCURRENCE",
+      "values": {
+        "procedure_occurrence_id": "PROC-611",
+        "person_id": "SYSBIO-P008",
+        "procedure_concept_id": "4266507",
+        "procedure_date": "2023-03-24",
+        "visit_occurrence_id": "V-611",
+        "provider_id": "PROV-AMPPD-MULTIOMICS"
+      }
+    },
+    {
+      "table": "SPECIMEN",
+      "values": {
+        "specimen_id": "SPEC-601",
+        "person_id": "SYSBIO-P008",
+        "specimen_concept_id": "4122283",
+        "specimen_date": "2023-03-15",
+        "quantity": "20",
+        "unit_concept_id": "8587"
+      }
+    },
+    {
+      "table": "MEASUREMENT",
+      "values": {
+        "measurement_id": "MEAS-601",
+        "person_id": "SYSBIO-P008",
+        "measurement_concept_id": "3015746",
+        "measurement_date": "2023-03-15",
+        "visit_occurrence_id": "V-601",
+        "meas_event_field_concept_id": "1147138",
+        "measurement_event_id": "PROC-601",
+        "provider_id": "PROV-AMPPD-MULTIOMICS"
+      }
+    },
+    {
+      "table": "MEASUREMENT",
+      "values": {
+        "measurement_id": "MEAS-610",
+        "person_id": "SYSBIO-P008",
+        "measurement_concept_id": "40758362",
+        "measurement_date": "2023-03-22",
+        "visit_occurrence_id": "V-610",
+        "meas_event_field_concept_id": "1147138",
+        "measurement_event_id": "PROC-610",
+        "provider_id": "PROV-AMPPD-MULTIOMICS"
+      }
+    },
+    {
+      "table": "MEASUREMENT",
+      "values": {
+        "measurement_id": "MEAS-611",
+        "person_id": "SYSBIO-P008",
+        "measurement_concept_id": "40758337",
+        "measurement_date": "2023-03-24",
+        "visit_occurrence_id": "V-611",
+        "meas_event_field_concept_id": "1147138",
+        "measurement_event_id": "PROC-611",
+        "provider_id": "PROV-AMPPD-MULTIOMICS"
+      }
+    },
+    {
+      "table": "FACT_RELATIONSHIP",
+      "values": {
+        "domain_concept_id_1": "36",
+        "fact_id_1": "SPEC-601",
+        "domain_concept_id_2": "21",
+        "fact_id_2": "MEAS-601",
+        "relationship_concept_id": "32669"
+      }
+    },
+    {
+      "table": "FACT_RELATIONSHIP",
+      "values": {
+        "domain_concept_id_1": "36",
+        "fact_id_1": "SPEC-601",
+        "domain_concept_id_2": "21",
+        "fact_id_2": "MEAS-610",
+        "relationship_concept_id": "32669"
+      }
+    },
+    {
+      "table": "FACT_RELATIONSHIP",
+      "values": {
+        "domain_concept_id_1": "36",
+        "fact_id_1": "SPEC-601",
+        "domain_concept_id_2": "21",
+        "fact_id_2": "MEAS-611",
+        "relationship_concept_id": "32669"
+      }
+    },
+    {
+      "table": "ASSAY",
+      "values": {
+        "assay_id": "A601",
+        "assay_type": "snRNAseq",
+        "platform": "10x Chromium v3",
+        "suspension_type": "single-nucleus",
+        "analyte_type": "RNA"
+      }
+    },
+    {
+      "table": "ASSAY",
+      "values": {
+        "assay_id": "A602",
+        "assay_type": "WGS",
+        "platform": "Illumina NovaSeq 6000",
+        "suspension_type": "bulk",
+        "analyte_type": "DNA"
+      }
+    },
+    {
+      "table": "FILE_ASSET",
+      "values": {
+        "file_asset_id": "F601",
+        "assay_id": "A601",
+        "derived_from_file_asset_id": "",
+        "file_name": "SYSBIO-P008_A601_R1.fastq.gz",
+        "file_format": "fastq.gz",
+        "file_role": "primary_sequence",
+        "uri": "s3://amp-pd-omics/A601/SYSBIO-P008_A601_R1.fastq.gz",
+        "access_level": "controlled"
+      }
+    },
+    {
+      "table": "FILE_ASSET",
+      "values": {
+        "file_asset_id": "F602",
+        "assay_id": "A601",
+        "derived_from_file_asset_id": "",
+        "file_name": "SYSBIO-P008_A601_R2.fastq.gz",
+        "file_format": "fastq.gz",
+        "file_role": "primary_sequence",
+        "uri": "s3://amp-pd-omics/A601/SYSBIO-P008_A601_R2.fastq.gz",
+        "access_level": "controlled"
+      }
+    },
+    {
+      "table": "FILE_ASSET",
+      "values": {
+        "file_asset_id": "F603",
+        "assay_id": "A601",
+        "derived_from_file_asset_id": "F601",
+        "file_name": "SYSBIO-P008_A601_filtered_matrix.h5",
+        "file_format": "h5",
+        "file_role": "count_matrix_filtered",
+        "uri": "s3://amp-pd-omics/A601/SYSBIO-P008_A601_filtered_matrix.h5",
+        "access_level": "controlled"
+      }
+    },
+    {
+      "table": "FILE_ASSET",
+      "values": {
+        "file_asset_id": "F611",
+        "assay_id": "A602",
+        "derived_from_file_asset_id": "",
+        "file_name": "SYSBIO-P008_A602_R1.fastq.gz",
+        "file_format": "fastq.gz",
+        "file_role": "primary_sequence",
+        "uri": "s3://amp-pd-omics/A602/SYSBIO-P008_A602_R1.fastq.gz",
+        "access_level": "controlled"
+      }
+    },
+    {
+      "table": "FILE_ASSET",
+      "values": {
+        "file_asset_id": "F612",
+        "assay_id": "A602",
+        "derived_from_file_asset_id": "",
+        "file_name": "SYSBIO-P008_A602_R2.fastq.gz",
+        "file_format": "fastq.gz",
+        "file_role": "primary_sequence",
+        "uri": "s3://amp-pd-omics/A602/SYSBIO-P008_A602_R2.fastq.gz",
+        "access_level": "controlled"
+      }
+    },
+    {
+      "table": "FILE_ASSET",
+      "values": {
+        "file_asset_id": "F613",
+        "assay_id": "A602",
+        "derived_from_file_asset_id": "F611",
+        "file_name": "SYSBIO-P008_A602_variants.vcf.gz",
+        "file_format": "vcf.gz",
+        "file_role": "variant_calls",
+        "uri": "s3://amp-pd-omics/A602/SYSBIO-P008_A602_variants.vcf.gz",
+        "access_level": "controlled"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-FILE-F601",
+        "person_id": "SYSBIO-P008",
+        "observation_concept_id": "4303445",
+        "observation_date": "2023-03-27",
+        "visit_occurrence_id": "V-610",
+        "obs_event_field_concept_id": "2000000102",
+        "observation_event_id": "F601",
+        "provider_id": "PROV-AMPPD-MULTIOMICS"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-FILE-F602",
+        "person_id": "SYSBIO-P008",
+        "observation_concept_id": "4303445",
+        "observation_date": "2023-03-27",
+        "visit_occurrence_id": "V-610",
+        "obs_event_field_concept_id": "2000000102",
+        "observation_event_id": "F602",
+        "provider_id": "PROV-AMPPD-MULTIOMICS"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-FILE-F603",
+        "person_id": "SYSBIO-P008",
+        "observation_concept_id": "4303445",
+        "observation_date": "2023-03-30",
+        "visit_occurrence_id": "V-610",
+        "obs_event_field_concept_id": "2000000102",
+        "observation_event_id": "F603",
+        "provider_id": "PROV-AMPPD-MULTIOMICS"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-FILE-F611",
+        "person_id": "SYSBIO-P008",
+        "observation_concept_id": "4303445",
+        "observation_date": "2023-03-30",
+        "visit_occurrence_id": "V-611",
+        "obs_event_field_concept_id": "2000000102",
+        "observation_event_id": "F611",
+        "provider_id": "PROV-AMPPD-MULTIOMICS"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-FILE-F612",
+        "person_id": "SYSBIO-P008",
+        "observation_concept_id": "4303445",
+        "observation_date": "2023-03-30",
+        "visit_occurrence_id": "V-611",
+        "obs_event_field_concept_id": "2000000102",
+        "observation_event_id": "F612",
+        "provider_id": "PROV-AMPPD-MULTIOMICS"
+      }
+    },
+    {
+      "table": "OBSERVATION",
+      "values": {
+        "observation_id": "OBS-FILE-F613",
+        "person_id": "SYSBIO-P008",
+        "observation_concept_id": "4303445",
+        "observation_date": "2023-04-02",
+        "visit_occurrence_id": "V-611",
+        "obs_event_field_concept_id": "2000000102",
+        "observation_event_id": "F613",
+        "provider_id": "PROV-AMPPD-MULTIOMICS"
+      }
+    }
+  ]
+}
