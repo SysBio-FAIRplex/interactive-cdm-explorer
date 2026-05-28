@@ -5,3 +5,7 @@ dist/
 .vite/
 .vscode/
 .idea/
+
+# Windows NTFS metadata streams from downloaded files
+*:Zone.Identifier
+*Zone.Identifier
